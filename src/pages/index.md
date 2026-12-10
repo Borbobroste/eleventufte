@@ -9,7 +9,9 @@ compact: true
 <img src="/assets/couverture.png"  
 alt="Couverture de Francophonie : Une généalogie barbare">
 
-<h1>Une autre histoire littéraire de la francophonie</h1>
+<h1 style="margin-left: 0; margin-right: 0; max-width: 100%; box-sizing: border-box;">
+Une autre histoire littéraire de la francophonie
+</h1>
 
 « <span class="small-caps">"Qu’est-ce que la francophonie ?"</span> était notre grande question de littérature, mais la profusion de discours autour d’un terme dont le sens se dérobait avait fini par produire une forme d’inintelligibilité du concept, en grande partie due à l’impossibilité, théorisée et affirmée, de produire de l’historicité, c’est-à-dire, ici, une histoire littéraire. 
 
