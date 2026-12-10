@@ -139,12 +139,5 @@ section > p {
 
 /* H1 de la page d'accueil */
 .home-title {
-  font-size: 3rem;
-  color: #BEC2CB;
-}
-
-/* Petites capitales */
-.small-caps {
-  font-variant: small-caps;
-  color: #BEC2CB;
+  color: #AEB6C5;
 }
