@@ -1,6 +1,6 @@
 ---
 title: "Francophonie : une généalogie barbare — Nicolas Hossard"
-subtitle: ”Une autre histoire littéraire de la francophonie."
+subtitle: Une autre histoire littéraire de la francophonie
 permalink: "/"
 bodyClass: accueil
 compact: true
