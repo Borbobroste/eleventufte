@@ -136,3 +136,15 @@ section > p {
   text-align: center;
   margin-top: 2rem;
 }
+
+/* H1 de la page d'accueil */
+.home-title {
+  font-size: 3rem;
+  color: #BEC2CB;
+}
+
+/* Petites capitales */
+.small-caps {
+  font-variant: small-caps;
+  color: #BEC2CB;
+}
