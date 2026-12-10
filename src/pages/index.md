@@ -9,7 +9,7 @@ compact: true
 <img src="/assets/couverture.png"  
 alt="Couverture de Francophonie : Une généalogie barbare">
 
-<h1 style="margin-left: 0; margin-right: 0; max-width: 100%; box-sizing: border-box;">
+<h1 style="font-size: 2.4rem; line-height: 1.15;">
 Une autre histoire littéraire de la francophonie
 </h1>
 
