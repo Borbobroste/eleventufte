@@ -23,7 +23,7 @@ qui fondent les corpus à l’intérieur de la langue française.
 
 J’espérais alors amorcer une réflexion collective apaisée autour d’une autre histoire littéraire, synthèse entre mémoires nationale et postcoloniale, plus à même de répondre aux enjeux politiques et pédagogiques actuels. »
 
-*Voilà plus de dix ans que Nicolas Hossard s’emploie, d’abord à l’Université, puis en dehors, à faire émerger une autre histoire littéraire de la francophonie. Il publie aujourd’hui* Francophonie : une généalogie barbare*.*
+*Voilà plus de dix ans que Nicolas Hossard s’emploie, d’abord à l’Université, puis en dehors, à faire émerger une autre histoire littéraire de la francophonie. Il publie aujourd’hui* Francophonie&nbsp: une généalogie barbare*.*
 
 <p class="preface-link"><a href="/preface.pdf">Lire la préface →</a></p>
 
