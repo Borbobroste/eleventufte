@@ -1,8 +1,11 @@
 <!DOCTYPE html><html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">  <title>{{ title }} — barbarophonie</title>  <link rel="stylesheet" href="/assets/tufte-css/tufte.min.css">  <style>
-    html, body {
+  <meta name="viewport" content="width=device-width, initial-scale=1">  <title>{{ title }} — barbarophonie</title>  <link rel="stylesheet" href="/assets/main.css">
+  <link rel="stylesheet" href="/assets/tufte-css/tufte.min.css">
+  <link rel="stylesheet" href="https://use.fontawesome.com/3434e84155.css">  <style>
+    html,
+    body {
       background: #fffff8 !important;
       color: #111 !important;
     }
@@ -14,8 +17,11 @@
       font-family: "ET Book", Palatino, "Palatino Linotype", serif;
     }
 
-    a {
-      color: inherit;
+    a,
+    a:visited,
+    a:hover,
+    a:focus {
+      background: transparent;
     }
 
     .site-header {
@@ -49,7 +55,6 @@
       position: absolute;
       top: 2.5rem;
       right: 0;
-      left: auto;
       z-index: 100;
       min-width: 220px;
       padding: 1rem;
@@ -119,7 +124,7 @@
     }
 
     footer a {
-      color: #999;
+      color: #999 !important;
       text-decoration: none;
     }
 
@@ -159,18 +164,16 @@
   </header>  <p class="pdf-link">
     <a href="/preface.pdf">▧ Lire la préface en PDF</a>
   </p>  <article>
-    <h1>{{ title }}</h1><p class="subtitle">{{ subtitle }}</p>
-
-{{ content | safe }}
-
+    <h1>{{ title }}</h1>
+    <p class="subtitle">{{ subtitle }}</p>
+    {{ content | safe }}
   </article>  <footer>
-    <p class="social-links">  <a href="/" aria-label="Accueil">
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/>
-    </svg>
-  </a>
-
-  <a href="/search" aria-label="Recherche">
+    <p class="social-links">
+      <a href="/" aria-label="Accueil">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/>
+        </svg>
+      </a>  <a href="/search" aria-label="Recherche">
     <svg viewBox="0 0 24 24" aria-hidden="true">
       <path d="M10 3a7 7 0 1 0 4.4 12.45L20 21l1-1-5.55-5.6A7 7 0 0 0 10 3zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/>
     </svg>
@@ -181,7 +184,6 @@
       <path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z"/>
     </svg>
   </a>
-
 </p>
 
   </footer>  <script src="/assets/menu.js"></script></body>
