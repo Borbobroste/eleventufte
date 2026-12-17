@@ -106,7 +106,7 @@
 
 
     /* =================================
-       EN-TÊTE ET IDENTITÉ DU SITE
+       EN-TÊTE
     ================================= */
 
     .site-header {
@@ -176,7 +176,7 @@
 
 
     /* =================================
-       TEXTE DE LA PRÉFACE
+       TITRE ET CORPS DE LA PRÉFACE
     ================================= */
 
     article {
@@ -195,13 +195,24 @@
       margin-bottom: 3rem;
     }
 
+    /* Justification du texte */
+
     article p {
       text-align: justify;
     }
 
+
+    /* =================================
+       SIGNATURE
+    ================================= */
+
     .signature {
-      text-align: right;
+      text-align: left;
+      font-family: "et-book", "ET Book", Georgia, serif;
+      font-size: 1.4rem;
+      line-height: 2rem;
       font-style: italic;
+      color: #111;
       margin-top: 2rem;
     }
 
@@ -213,86 +224,4 @@
     .pdf-link {
       margin-top: 4rem;
       text-align: center;
-      font-family: "Inconsolata", monospace;
-      font-size: 0.95rem;
-    }
-
-
-    /* =================================
-       MOBILE
-    ================================= */
-
-    @media (max-width: 760px) {
-
-      .site-header {
-        align-items: center;
-        margin-bottom: 3rem;
-      }
-
-      .site-menu {
-        min-width: 12rem;
-      }
-
-      article p {
-        text-align: left;
-      }
-
-    }
-
-  </style>
-</head>
-
-
-<body>
-
-<header class="site-header">
-
-  <div class="site-brand">
-    <a href="/" class="site-title">barbarophonie</a>
-  </div>
-
-  <nav class="site-nav">
-
-    <button class="menu-toggle"
-            type="button"
-            aria-label="Ouvrir le menu"
-            aria-expanded="false">
-      ☰
-    </button>
-
-    <div class="site-menu">
-      <a href="/">Accueil</a>
-      <a href="/preface/">Préface</a>
-      <a href="/table-des-matieres.pdf">Table des matières</a>
-      <a href="https://amzn.eu/d/03eizw3q">Le livre</a>
-      <a href="/contact/">Contact</a>
-    </div>
-
-  </nav>
-
-</header>
-
-
-<article>
-
-  <h1>Préface</h1>
-
-  <p class="subtitle">
-    Francophonie : une généalogie barbare
-  </p>
-
-  {{ content | safe }}
-
-  <p class="pdf-link">
-    <a href="/preface.pdf">
-      Lire ou télécharger la préface en PDF
-    </a>
-  </p>
-
-</article>
-
-
-<script src="/assets/menu.js"></script>
-
-</body>
-</html>
+      font-family: "In
