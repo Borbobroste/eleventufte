@@ -5,35 +5,109 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Préface — Francophonie : une généalogie barbare</title>
-  <meta name="description" content="Préface du livre Francophonie : une généalogie barbare, de Nicolas Hossard.">
 
-  <link rel="stylesheet" href="/assets/tufte-css/tufte.min.css">
+  <meta name="description"
+        content="Préface du livre Francophonie : une généalogie barbare, de Nicolas Hossard.">
+
+  <link rel="stylesheet"
+        href="/assets/tufte-css/tufte.min.css">
 
   <style>
+
+    /* =================================
+       POLICES
+    ================================= */
+
     @font-face {
       font-family: "Inconsolata";
       src: url("/assets/inconsolata/Inconsolata-Medium.ttf");
       font-weight: 500;
     }
 
-    body {
-      background: #fffff8 !important;
-      color: #111 !important;
+    @font-face {
+      font-family: "Inconsolata";
+      src: url("/assets/inconsolata/Inconsolata-Bold.ttf");
+      font-weight: 700;
+    }
+
+    @font-face {
+      font-family: "Didot HTF6";
+      src: url("/assets/Didot/Didot L06 Light.otf");
+      font-weight: 300;
+    }
+
+    @font-face {
+      font-family: "Didot HTF6";
+      src: url("/assets/Didot/Didot L06 Light Italic.otf");
+      font-style: italic;
+      font-weight: 300;
+    }
+
+
+    /* =================================
+       THÈME TUFTE CLAIR
+    ================================= */
+
+    html {
       color-scheme: light;
     }
 
-    body, body p, body article {
+    body {
+      background-color: #fffff8 !important;
       color: #111 !important;
     }
 
-    body h1, body h2, body h3 {
+    body,
+    body article,
+    body p,
+    body h1,
+    body h2,
+    body h3 {
       color: #111 !important;
     }
 
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #fffff8 !important;
+        color: #111 !important;
+      }
+
+      body article,
+      body p,
+      body h1,
+      body h2,
+      body h3 {
+        color: #111 !important;
+      }
+    }
+
+
+    /* =================================
+       LIENS
+    ================================= */
+
+    body a,
     body a:link,
     body a:visited {
-      color: #482C86;
+      color: #482C86 !important;
+      background: none !important;
+      background-image: none !important;
+      text-shadow: none !important;
+      box-shadow: none !important;
+      text-decoration: underline;
+      text-decoration-color: #482C86;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
     }
+
+    body a:hover {
+      color: #7660A5 !important;
+    }
+
+
+    /* =================================
+       EN-TÊTE ET IDENTITÉ DU SITE
+    ================================= */
 
     .site-header {
       display: flex;
@@ -43,26 +117,67 @@
       font-family: "Inconsolata", monospace;
     }
 
+    .site-brand {
+      display: flex;
+      align-items: center;
+    }
+
     .site-title {
       font-family: "Inconsolata", monospace;
-      font-weight: bold;
+      font-weight: 700;
       font-size: 1.1rem;
-      text-decoration: none;
-      color: #482C86 !important;
+      text-decoration: none !important;
+    }
+
+
+    /* =================================
+       MENU HAMBURGER
+    ================================= */
+
+    .site-nav {
+      position: relative;
+    }
+
+    .menu-toggle {
+      display: block;
+      font-family: "Inconsolata", monospace;
+      font-size: 2rem;
+      color: #777 !important;
+      background: transparent;
+      border: none;
+      padding: 0;
+      cursor: pointer;
     }
 
     .site-menu {
+      display: none;
+      position: absolute;
+      top: 2.5rem;
+      right: 0;
+      min-width: 12rem;
+      padding: 0.8rem 0;
+      z-index: 10;
+      background: #fffff8;
+    }
+
+    .site-menu.is-open {
       display: flex;
-      flex-wrap: wrap;
-      gap: 1.2rem;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.6rem;
     }
 
     .site-menu a {
       font-family: "Inconsolata", monospace;
-      font-size: 0.9rem;
-      color: #482C86 !important;
-      text-decoration: none;
+      font-size: 0.95rem;
+      text-decoration: none !important;
+      background: none !important;
     }
+
+
+    /* =================================
+       TEXTE DE LA PRÉFACE
+    ================================= */
 
     article {
       padding-top: 1rem;
@@ -71,6 +186,7 @@
     article h1 {
       font-family: "Didot HTF6", "ET Book", Georgia, serif;
       font-weight: 300;
+      margin-top: 0;
       margin-bottom: 1rem;
     }
 
@@ -89,6 +205,11 @@
       margin-top: 2rem;
     }
 
+
+    /* =================================
+       LIEN VERS LE PDF
+    ================================= */
+
     .pdf-link {
       margin-top: 4rem;
       text-align: center;
@@ -96,65 +217,80 @@
       font-size: 0.95rem;
     }
 
+
+    /* =================================
+       MOBILE
+    ================================= */
+
     @media (max-width: 760px) {
+
       .site-header {
-        align-items: flex-start;
+        align-items: center;
+        margin-bottom: 3rem;
       }
 
       .site-menu {
-        gap: 0.6rem;
-        flex-direction: column;
-        align-items: flex-end;
+        min-width: 12rem;
       }
+
+      article p {
+        text-align: left;
+      }
+
     }
 
-    /* Neutralisation du mode sombre automatique de Tufte Min */
-    @media (prefers-color-scheme: dark) {
-      body {
-        background: #fffff8 !important;
-        color: #111 !important;
-      }
-
-      body p,
-      body article,
-      body h1,
-      body h2,
-      body h3 {
-        color: #111 !important;
-      }
-
-      body a:link,
-      body a:visited {
-        color: #482C86 !important;
-      }
-    }
   </style>
 </head>
+
 
 <body>
 
 <header class="site-header">
-  <a href="/" class="site-title">barbarophonie</a>
 
-  <nav class="site-menu">
-    <a href="/">Accueil</a>
-    <a href="/preface/">Préface</a>
-    <a href="/table-des-matieres.pdf">Table des matières</a>
-    <a href="https://amzn.eu/d/03eizw3q">Le livre</a>
-    <a href="/contact/">Contact</a>
+  <div class="site-brand">
+    <a href="/" class="site-title">barbarophonie</a>
+  </div>
+
+  <nav class="site-nav">
+
+    <button class="menu-toggle"
+            type="button"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false">
+      ☰
+    </button>
+
+    <div class="site-menu">
+      <a href="/">Accueil</a>
+      <a href="/preface/">Préface</a>
+      <a href="/table-des-matieres.pdf">Table des matières</a>
+      <a href="https://amzn.eu/d/03eizw3q">Le livre</a>
+      <a href="/contact/">Contact</a>
+    </div>
+
   </nav>
+
 </header>
 
+
 <article>
+
   <h1>Préface</h1>
-  <p class="subtitle">Francophonie : une généalogie barbare</p>
+
+  <p class="subtitle">
+    Francophonie : une généalogie barbare
+  </p>
 
   {{ content | safe }}
 
   <p class="pdf-link">
-    <a href="/preface.pdf">Lire ou télécharger la préface en PDF</a>
+    <a href="/preface.pdf">
+      Lire ou télécharger la préface en PDF
+    </a>
   </p>
+
 </article>
+
 
 <script src="/assets/menu.js"></script>
 
