@@ -1,17 +1,17 @@
 ---
-title: "Préface — Francophonie : une généalogie barbare"
+title: "Préface"
 permalink: "/preface/"
-bodyClass: preface-page
+bodyClass: "preface-page"
 ---
 
 <style>
 body.preface-page {
-  background-color: #F5F1E8 !important;
-  color: #252421 !important;
+  background-color: #fffff8 !important;
+  color: #111 !important;
 }
 </style>
 
-# Préface
+<!-- Colle ici le texte de ta préface -->
 
 Qu’est-ce que la francophonie ?” était notre grande question de littérature, mais la profusion de discours autour d’un terme dont le sens se dérobait avait fini par produire une forme d’inintelligibilité du concept, en grande partie due à l’impossibilité, théorisée et affirmée, de produire de l’historicité, c’est-à-dire, ici, une histoire littéraire.
 
