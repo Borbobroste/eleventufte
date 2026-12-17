@@ -1,97 +1,60 @@
-<!doctype html>
-
-<html lang="fr">
+<!DOCTYPE html><html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">  <title>Préface — Francophonie : une généalogie barbare</title>
-  <meta name="description" content="Préface du livre Francophonie : une généalogie barbare, de Nicolas Hossard.">  <link rel="stylesheet" href="/assets/tufte-css/tufte.min.css">  <style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">  <title>{{ title }} — barbarophonie</title>  <link rel="stylesheet" href="/assets/tufte-css/tufte.min.css">  <style>
     html, body {
       background: #fffff8 !important;
       color: #111 !important;
-      color-scheme: light;
     }
 
     body {
-      font-family: et-book, Georgia, serif;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 5%;
+      font-family: "ET Book", Palatino, "Palatino Linotype", serif;
     }
 
-    article {
-      padding-top: 1rem;
+    a {
+      color: inherit;
     }
-
-    article p {
-      text-align: justify;
-    }
-
-    article h1 {
-      font-family: "Didot HTF6", Georgia, serif;
-      font-weight: 300;
-    }
-
-    .subtitle {
-      font-style: italic;
-      margin-bottom: 3rem;
-    }
-
-    .signature {
-      text-align: right !important;
-      font-size: 1.4rem;
-      line-height: 2rem;
-      font-style: italic;
-      margin-top: 2rem;
-    }
-
-    a, a:link, a:visited {
-      color: #482C86 !important;
-      background: none !important;
-      background-image: none !important;
-      text-shadow: none !important;
-      box-shadow: none !important;
-    }
-
-    /* EN-TÊTE */
 
     .site-header {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      margin-bottom: 3rem;
-      font-family: Inconsolata, monospace;
+      align-items: flex-start;
+      margin-bottom: 2rem;
     }
 
     .site-title {
       font-family: Inconsolata, monospace;
-      font-weight: bold;
       font-size: 1.1rem;
-      text-decoration: none !important;
+      text-decoration: none;
     }
-
-    /* MENU DÉROULANT */
 
     .site-nav {
       position: relative;
+      text-align: right;
     }
 
     .menu-toggle {
-      font-size: 2rem;
-      color: #777 !important;
-      background: none;
       border: 0;
-      padding: 0;
+      background: transparent;
+      color: #111;
+      font-size: 1.5rem;
       cursor: pointer;
     }
 
     .site-menu {
       display: none;
       position: absolute;
-      right: 0;
       top: 2.5rem;
+      right: 0;
+      left: auto;
       z-index: 100;
       min-width: 220px;
-      width: max-content;
-      padding: 1rem 1.2rem;
+      padding: 1rem;
       background: #fffff8;
-      box-shadow: 0 3px 10px rgba(0,0,0,.08);
+      border: 1px solid #ddd;
     }
 
     .site-menu.is-open {
@@ -104,108 +67,122 @@
     .site-menu a {
       display: block;
       width: 100%;
+      text-align: right;
       white-space: nowrap;
       font-family: Inconsolata, monospace;
-      font-size: .95rem;
-      line-height: 1.6;
-      text-decoration: none !important;
+      font-size: .9rem;
+      text-decoration: none;
     }
-
-    /* LIEN PDF */
 
     .pdf-link {
-      margin-top: 4rem;
-      text-align: center !important;
+      margin: 0 0 2rem;
       font-family: Inconsolata, monospace;
+      font-size: .8rem;
+      text-align: left;
     }
 
-    /* PIED DE PAGE */
+    h1 {
+      font-family: "Didot HTF6", Didot, serif;
+      font-weight: normal;
+      text-align: center;
+      margin-bottom: .5rem;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-style: italic;
+      margin-bottom: 3rem;
+    }
+
+    article p {
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    .signature {
+      text-align: right !important;
+      margin-top: 2rem;
+    }
 
     footer {
-      display: block;
       margin-top: 4rem;
-      padding: 1rem 0 2rem;
-      text-align: center;
+      text-align: left;
+      color: #999;
     }
 
     footer .social-links {
       display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 2.5rem;
+      justify-content: flex-start;
+      gap: 1.2rem;
       margin: 0;
-      padding: 0;
     }
 
-    footer .social-links a {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: #482C86 !important;
-      text-decoration: none !important;
+    footer a {
+      color: #999;
+      text-decoration: none;
     }
 
-    footer .social-links svg {
-      width: 22px;
-      height: 22px;
-      display: block;
-      fill: none;
-      stroke: currentColor;
-      stroke-width: 1.8;
-      stroke-linecap: round;
-      stroke-linejoin: round;
+    footer svg {
+      width: 17px;
+      height: 17px;
+      fill: currentColor;
+      vertical-align: middle;
     }
 
-    @media (max-width: 760px) {
+    @media (max-width: 600px) {
+      body {
+        padding: 1.5rem 5%;
+      }
+
       article p {
         text-align: justify;
       }
     }
-  </style></head><body><header class="site-header">
-  <a href="/" class="site-title">barbarophonie</a>  <nav class="site-nav">
-    <button class="menu-toggle"
-            type="button"
-            aria-label="Ouvrir le menu"
-            aria-expanded="false">☰</button><div class="site-menu">
-  <a href="/">Accueil</a>
-  <a href="/preface/">Préface</a>
-  <a href="/table-des-matieres.pdf">Table des matières</a>
-  <a href="https://amzn.eu/d/03eizw3q">Le livre</a>
-  <a href="/contact/">Contact</a>
-</div>
+  </style></head><body>  <header class="site-header">
+    <div class="site-brand">
+      <a href="/" class="site-title">barbarophonie</a>
+    </div><nav class="site-nav">
+  <button class="menu-toggle" type="button"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false">☰</button>
 
-  </nav>
-</header><article>
-  <h1>Préface</h1>  <p class="subtitle">
-    Francophonie : une généalogie barbare
-  </p>{{ content | safe }}
+  <div class="site-menu">
+    <a href="/">Accueil</a>
+    <a href="/preface.pdf">Préface</a>
+    <a href="/table-des-matieres.pdf">Table des matières</a>
+    <a href="https://amzn.eu/d/03eizw3q">Le livre</a>
+    <a href="/contact/">Contact</a>
+  </div>
+</nav>
 
-  <p class="pdf-link">
-    <a href="/preface.pdf">Lire ou télécharger la préface en PDF</a>
-  </p>
-</article><footer>
-  <p class="social-links"><a href="/" aria-label="Accueil">
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <path d="M3 10.5L12 3l9 7.5"/>
-    <path d="M5.5 9.5V21h13V9.5"/>
-    <path d="M9.5 21v-7h5v7"/>
-  </svg>
-</a>
+  </header>  <p class="pdf-link">
+    <a href="/preface.pdf">▧ Lire la préface en PDF</a>
+  </p>  <article>
+    <h1>{{ title }}</h1><p class="subtitle">{{ subtitle }}</p>
 
-<a href="/search" aria-label="Recherche">
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <circle cx="10.5" cy="10.5" r="6.5"/>
-    <path d="M15.5 15.5L21 21"/>
-  </svg>
-</a>
+{{ content | safe }}
 
-<a href="/contact" aria-label="Contact">
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <rect x="3" y="5" width="18" height="14" rx="1"/>
-    <path d="M3 7l9 7 9-7"/>
-  </svg>
-</a>
+  </article>  <footer>
+    <p class="social-links">  <a href="/" aria-label="Accueil">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/>
+    </svg>
+  </a>
 
-  </p>
-</footer><script src="/assets/menu.js"></script></body>
+  <a href="/search" aria-label="Recherche">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M10 3a7 7 0 1 0 4.4 12.45L20 21l1-1-5.55-5.6A7 7 0 0 0 10 3zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/>
+    </svg>
+  </a>
+
+  <a href="/contact" aria-label="Contact">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z"/>
+    </svg>
+  </a>
+
+</p>
+
+  </footer>  <script src="/assets/menu.js"></script></body>
 </html>
