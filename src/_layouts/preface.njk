@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Préface — Francophonie : une généalogie barbare</title>
+  <meta name="description" content="Préface du livre Francophonie : une généalogie barbare, de Nicolas Hossard.">
+
+  <link rel="stylesheet" href="/assets/tufte-css/tufte.min.css">
+
+  <style>
+    @font-face {
+      font-family: "Inconsolata";
+      src: url("/assets/inconsolata/Inconsolata-Medium.ttf");
+      font-weight: 500;
+    }
+
+    body {
+      background: #fffff8 !important;
+      color: #111 !important;
+      color-scheme: light;
+    }
+
+    body, body p, body article {
+      color: #111 !important;
+    }
+
+    body h1, body h2, body h3 {
+      color: #111 !important;
+    }
+
+    body a:link,
+    body a:visited {
+      color: #482C86;
+    }
+
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 3rem;
+      font-family: "Inconsolata", monospace;
+    }
+
+    .site-title {
+      font-family: "Inconsolata", monospace;
+      font-weight: bold;
+      font-size: 1.1rem;
+      text-decoration: none;
+      color: #482C86 !important;
+    }
+
+    .site-menu {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+    }
+
+    .site-menu a {
+      font-family: "Inconsolata", monospace;
+      font-size: 0.9rem;
+      color: #482C86 !important;
+      text-decoration: none;
+    }
+
+    article {
+      padding-top: 1rem;
+    }
+
+    article h1 {
+      font-family: "Didot HTF6", "ET Book", Georgia, serif;
+      font-weight: 300;
+      margin-bottom: 1rem;
+    }
+
+    article .subtitle {
+      font-style: italic;
+      margin-bottom: 3rem;
+    }
+
+    article p {
+      text-align: justify;
+    }
+
+    .signature {
+      text-align: right;
+      font-style: italic;
+      margin-top: 2rem;
+    }
+
+    .pdf-link {
+      margin-top: 4rem;
+      text-align: center;
+      font-family: "Inconsolata", monospace;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 760px) {
+      .site-header {
+        align-items: flex-start;
+      }
+
+      .site-menu {
+        gap: 0.6rem;
+        flex-direction: column;
+        align-items: flex-end;
+      }
+    }
+
+    /* Neutralisation du mode sombre automatique de Tufte Min */
+    @media (prefers-color-scheme: dark) {
+      body {
+        background: #fffff8 !important;
+        color: #111 !important;
+      }
+
+      body p,
+      body article,
+      body h1,
+      body h2,
+      body h3 {
+        color: #111 !important;
+      }
+
+      body a:link,
+      body a:visited {
+        color: #482C86 !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <a href="/" class="site-title">barbarophonie</a>
+
+  <nav class="site-menu">
+    <a href="/">Accueil</a>
+    <a href="/preface/">Préface</a>
+    <a href="/table-des-matieres.pdf">Table des matières</a>
+    <a href="https://amzn.eu/d/03eizw3q">Le livre</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+</header>
+
+<article>
+  <h1>Préface</h1>
+  <p class="subtitle">Francophonie : une généalogie barbare</p>
+
+  {{ content | safe }}
+
+  <p class="pdf-link">
+    <a href="/preface.pdf">Lire ou télécharger la préface en PDF</a>
+  </p>
+</article>
+
+<script src="/assets/menu.js"></script>
+
+</body>
+</html>
