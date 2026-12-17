@@ -4,8 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">  <title>Préface — Francophonie : une généalogie barbare</title>
-  <meta name="description" content="Préface du livre Francophonie : une généalogie barbare, de Nicolas Hossard.">  <link rel="stylesheet" href="/assets/tufte-css/tufte.min.css">
-  <link rel="stylesheet" href="https://use.fontawesome.com/3434e84155.css">  <style>
+  <meta name="description" content="Préface du livre Francophonie : une généalogie barbare, de Nicolas Hossard.">  <link rel="stylesheet" href="/assets/tufte-css/tufte.min.css">  <style>
     html, body {
       background: #fffff8 !important;
       color: #111 !important;
@@ -50,6 +49,8 @@
       box-shadow: none !important;
     }
 
+    /* EN-TÊTE */
+
     .site-header {
       display: flex;
       justify-content: space-between;
@@ -64,6 +65,8 @@
       font-size: 1.1rem;
       text-decoration: none !important;
     }
+
+    /* MENU DÉROULANT */
 
     .site-nav {
       position: relative;
@@ -83,45 +86,74 @@
       position: absolute;
       right: 0;
       top: 2.5rem;
-      z-index: 10;
+      z-index: 100;
+      min-width: 220px;
+      width: max-content;
+      padding: 1rem 1.2rem;
       background: #fffff8;
-      padding: 1rem;
+      box-shadow: 0 3px 10px rgba(0,0,0,.08);
     }
 
     .site-menu.is-open {
       display: flex;
       flex-direction: column;
       align-items: flex-end;
-      gap: .6rem;
+      gap: .7rem;
     }
 
     .site-menu a {
+      display: block;
+      width: 100%;
+      white-space: nowrap;
       font-family: Inconsolata, monospace;
+      font-size: .95rem;
+      line-height: 1.6;
       text-decoration: none !important;
     }
 
+    /* LIEN PDF */
+
     .pdf-link {
       margin-top: 4rem;
-      text-align: center;
+      text-align: center !important;
       font-family: Inconsolata, monospace;
     }
 
+    /* PIED DE PAGE */
+
     footer {
-      text-align: center;
+      display: block;
       margin-top: 4rem;
-      padding-bottom: 2rem;
+      padding: 1rem 0 2rem;
+      text-align: center;
     }
 
     footer .social-links {
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 2rem;
+      gap: 2.5rem;
+      margin: 0;
+      padding: 0;
     }
 
     footer .social-links a {
-      font-size: 1.2rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #482C86 !important;
       text-decoration: none !important;
+    }
+
+    footer .social-links svg {
+      width: 22px;
+      height: 22px;
+      display: block;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
     @media (max-width: 760px) {
@@ -152,16 +184,28 @@
     <a href="/preface.pdf">Lire ou télécharger la préface en PDF</a>
   </p>
 </article><footer>
-  <p class="social-links">
-    <a href="/" aria-label="Accueil">
-      <span class="fas fa-home"></span>
-    </a>
-    <a href="/search" aria-label="Recherche">
-      <span class="fas fa-search"></span>
-    </a>
-    <a href="/contact" aria-label="Contact">
-      <span class="fas fa-envelope"></span>
-    </a>
+  <p class="social-links"><a href="/" aria-label="Accueil">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M3 10.5L12 3l9 7.5"/>
+    <path d="M5.5 9.5V21h13V9.5"/>
+    <path d="M9.5 21v-7h5v7"/>
+  </svg>
+</a>
+
+<a href="/search" aria-label="Recherche">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="10.5" cy="10.5" r="6.5"/>
+    <path d="M15.5 15.5L21 21"/>
+  </svg>
+</a>
+
+<a href="/contact" aria-label="Contact">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <rect x="3" y="5" width="18" height="14" rx="1"/>
+    <path d="M3 7l9 7 9-7"/>
+  </svg>
+</a>
+
   </p>
 </footer><script src="/assets/menu.js"></script></body>
 </html>
