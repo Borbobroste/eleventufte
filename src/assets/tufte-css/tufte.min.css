@@ -191,5 +191,5 @@ body:has(.lecture-page) .theme-toggle svg {
 body:has(.lecture-page) .theme-toggle:hover,
 body:has(.lecture-page) .theme-toggle:focus,
 body:has(.lecture-page) .theme-toggle:active {
-  color: #482C86 !important;
+  color: #777 !important;
 }
