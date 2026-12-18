@@ -6,8 +6,8 @@ layout: base
   /* Fond ivoire réservé aux pages de lecture */
   html:has(.lecture-page),
   body:has(.lecture-page) {
-    background:  #f4f1ea !important;
-   color: #1F1E1B !important;
+    background: #f4f1ea !important;
+    color: #1F1E1B !important;
     color-scheme: light;
   }
 
@@ -93,14 +93,48 @@ layout: base
     display: flex !important;
   }
 
-.site-brand .site-title,
-.site-brand .site-title:link,
-.site-brand .site-title:visited,
-.site-brand .site-title:hover,
-.site-brand .site-title:active {
-  color: #482C86 !important;
-}
+  /* Identité du site */
+  .site-brand .site-title,
+  .site-brand .site-title:link,
+  .site-brand .site-title:visited,
+  .site-brand .site-title:hover,
+  .site-brand .site-title:active {
+    color: #482C86 !important;
+  }
 
+  /* Mode sombre : pages de lecture uniquement */
+  html.lecture-dark:has(.lecture-page),
+  html.lecture-dark:has(.lecture-page) body {
+    background: #292724 !important;
+    color: #E2DED5 !important;
+    color-scheme: dark;
+  }
+
+  html.lecture-dark .lecture-page,
+  html.lecture-dark .lecture-page h1,
+  html.lecture-dark .lecture-page h2,
+  html.lecture-dark .lecture-page h3,
+  html.lecture-dark .lecture-page p {
+    color: #E2DED5 !important;
+  }
+
+  html.lecture-dark .lecture-page a,
+  html.lecture-dark .lecture-page a:link,
+  html.lecture-dark .lecture-page a:visited {
+    color: #482C86;
+    background: none;
+    text-shadow: none;
+  }
+
+  html.lecture-dark .site-header a,
+  html.lecture-dark footer a {
+    background: none !important;
+    color: #777 !important;
+  }
+
+  html.lecture-dark .site-brand .site-title {
+    color: #482C86 !important;
+  }
 </style>
 
 <div class="lecture-page">
