@@ -159,7 +159,7 @@ body.accueil a:hover {
   text-shadow: none !important;
 }
 
-/* Bouton de thème dans la navigation */
+/* Bouton de thème */
 .theme-toggle {
   display: none !important;
 }
@@ -170,9 +170,6 @@ body:has(.lecture-page) .theme-toggle {
   justify-content: center;
   width: 2.4rem;
   height: 2.4rem;
-  font-family: "Inconsolata", monospace;
-  font-size: 2rem !important;
-  line-height: 1;
   color: #777 !important;
   background: none !important;
   border: none;
@@ -181,12 +178,18 @@ body:has(.lecture-page) .theme-toggle {
   cursor: pointer;
 }
 
+body:has(.lecture-page) .theme-toggle svg {
+  width: 1.45rem;
+  height: 1.45rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 body:has(.lecture-page) .theme-toggle:hover,
 body:has(.lecture-page) .theme-toggle:focus,
 body:has(.lecture-page) .theme-toggle:active {
-  color: #777 !important;
-}
-
-body:has(.lecture-page) .theme-toggle:not(:empty) {
-  transform: none;
+  color: #482C86 !important;
 }
