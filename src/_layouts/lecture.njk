@@ -36,28 +36,14 @@ layout: base
     color: #482C86;
   }
 
-  /* Lien PDF aligné à droite de la colonne */
-  .lecture-page .pdf-link {
-    width: 55%;
-    margin: 0 40% 1.5rem 5%;
-    text-align: right;
-    font-family: Inconsolata, monospace;
-    font-size: .9rem;
-  }
-
-  .lecture-page .pdf-link a {
-    color: #777;
-    text-decoration: none;
-  }
-
-  /* Signature alignée sur le lien PDF */
+  /* Signature */
   .lecture-page .signature {
-    width: 55%;
-    margin: 2rem 40% 0 5%;
+    width: 100%;
     text-align: right !important;
     font-size: 1.4rem;
     line-height: 2rem;
     font-style: italic;
+    margin-top: 2rem;
   }
 
   /* Supprimer le surlignement des liens */
@@ -84,15 +70,5 @@ layout: base
 </style>
 
 <div class="lecture-page">
-
-  {% if pdf %}
-  <p class="pdf-link">
-    <a href="{{ pdf }}" aria-label="Lire en version PDF">
-      Lire en version PDF →
-    </a>
-  </p>
-  {% endif %}
-
   {{ content | safe }}
-
 </div>
