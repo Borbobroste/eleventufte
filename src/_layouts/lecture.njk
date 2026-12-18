@@ -102,11 +102,11 @@ layout: base
     color: #482C86 !important;
   }
 
-  /* Mode sombre : pages de lecture uniquement */
+  /* Mode sombre : identité visuelle de l'accueil */
   html.lecture-dark:has(.lecture-page),
   html.lecture-dark:has(.lecture-page) body {
-    background: #292724 !important;
-    color: #E2DED5 !important;
+    background: #080D1F !important;
+    color: #E2EAF0 !important;
     color-scheme: dark;
   }
 
@@ -115,7 +115,7 @@ layout: base
   html.lecture-dark .lecture-page h2,
   html.lecture-dark .lecture-page h3,
   html.lecture-dark .lecture-page p {
-    color: #E2DED5 !important;
+    color: #E2EAF0 !important;
   }
 
   html.lecture-dark .lecture-page a,
@@ -135,18 +135,3 @@ layout: base
   html.lecture-dark .site-brand .site-title {
     color: #482C86 !important;
   }
-</style>
-
-<div class="lecture-page">
-
-  {% if pdf %}
-  <p class="pdf-link">
-    <a href="{{ pdf }}" aria-label="Télécharger le texte en PDF">
-      ▣ PDF
-    </a>
-  </p>
-  {% endif %}
-
-  {{ content | safe }}
-
-</div>
