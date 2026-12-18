@@ -199,14 +199,15 @@ article p {
 }
 
 .intro .home-title {
-  display: inline;
+  display: inline !important;
   font-family: "ET Book", Georgia, serif !important;
   font-variant: small-caps !important;
-  font-size: inherit !important;
-  font-weight: normal;
-  line-height: inherit;
-  margin: 0;
-  padding: 0;
+  font-size: 1.4rem !important;
+  font-weight: normal !important;
+  line-height: 2rem !important;
+  text-transform: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
 .intro .home-title span {
