@@ -62,6 +62,8 @@ article img {
 .signature {
   text-align: right;
   font-style: italic;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .site-nav a {
@@ -73,7 +75,6 @@ article img {
   background: none;
   background-repeat: no-repeat;
 }
-
 
 .contact-form {
   margin-top: 3rem;
@@ -138,6 +139,7 @@ article img {
 
 .site-nav {
   position: relative;
+  margin-right: 0.8rem;
 }
 
 .site-menu {
@@ -175,41 +177,4 @@ article.compact-page img {
 }
 
 article.compact-page .preface-link {
-  margin-bottom: 1.5rem;
-}
-
-article.compact-page .bio {
-  margin-top: 2rem;
-}
-
-.preface-link a,
-.index-links a {
-  font-weight: 600;
-}
-
-article p {
-  text-align: justify;
-}
-
-.home-title {
-  font-family: "Inconsolata", monospace !important;
-  font-size: 2rem !important;
-  font-weight: normal !important;
-  text-align: left !important;
-  margin-top: 0 !important;
-}
-
-.intro {
-  font-family: "ET Book", Georgia, serif;
-  font-size: 1.4rem;
-  line-height: 2rem;
-  text-align: justify;
-}
-
-.intro {
-  font-family: "Inconsolata", monospace;
-  font-size: 1.1rem;
-  font-weight: 400;
-  line-height: 1.6;
-  text-align: left;
-}
+  margin
