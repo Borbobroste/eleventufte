@@ -178,3 +178,10 @@ article.compact-page img {
 
 article.compact-page .preface-link {
   margin
+.lecture-heading .pdf-link a,
+.lecture-heading .pdf-link a:link,
+.lecture-heading .pdf-link a:visited {
+  color: #777 !important;
+  font-weight: normal !important;
+  text-decoration: none !important;
+}
