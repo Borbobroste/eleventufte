@@ -191,10 +191,21 @@ article p {
   text-align: justify;
 }
 
+.intro {
+  font-family: et-book, Georgia, serif;
+  font-size: 1.4rem;
+  line-height: 2rem;
+  text-align: justify;
+}
+
 .intro .home-title {
   display: inline;
-  font-family: "Inconsolata", monospace;
-  font-size: 1.5rem;
+  font-family: "Inconsolata", monospace !important;
+  font-size: 1.5rem !important;
   font-weight: normal;
+  line-height: inherit;
   margin: 0;
+  padding: 0;
+  text-align: inherit;
+  color: inherit;
 }
