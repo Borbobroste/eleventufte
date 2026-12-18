@@ -2,7 +2,8 @@
 title: "Préface"
 subtitle: "Francophonie : une généalogie barbare"
 permalink: "/preface/"
-layout: "preface.njk"
+layout: "lecture.njk"
+pdf: "/preface.pdf"
 ---
 
 J’ai consacré une partie de ma jeunesse à des recherches sur la francophonie en littérature, d’abord à l’Université, dans le cadre d’un doctorat à la Sorbonne. Après la censure d’un de mes articles par le Conseil national du livre, puis par le comité scientifique en charge de le relire et enfin par ma directrice de thèse qui coordonnait l’ouvrage, je fus contraint, en 2014, d’arrêter ma thèse, puisque je n’étais pas autorisé à y soutenir mes analyses (dans cet article, j’étudiais le rapport de l’écrivain algérien Kateb Yacine à la littérature française, notamment tout le travail de réécritures rimbaldiennes).
