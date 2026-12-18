@@ -191,8 +191,16 @@ article p {
   text-align: justify;
 }
 
+.home-title {
+  font-family: "Inconsolata", monospace !important;
+  font-size: 2rem !important;
+  font-weight: normal !important;
+  text-align: left !important;
+  margin-top: 0 !important;
+}
+
 .intro {
-  font-family: et-book, Georgia, serif;
+  font-family: "ET Book", Georgia, serif;
   font-size: 1.4rem;
   line-height: 2rem;
   text-align: justify;
