@@ -4,10 +4,10 @@
   if (!button) return;
 
   const moon = `
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5
-      8.5 8.5 0 1 0 20.5 15.5Z"/>
-    </svg>`;
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M19 15.5A8 8 0 0 1 8.5 5
+    A8.5 8.5 0 1 0 19 15.5Z"/>
+  </svg>`;
 
   const sun = `
     <svg viewBox="0 0 24 24" aria-hidden="true">
