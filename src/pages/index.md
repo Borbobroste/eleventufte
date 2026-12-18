@@ -17,7 +17,7 @@ Que voulait donc dire ce mot critiqué par beaucoup pour son "néocolonialisme" 
 
 Par la littérature, bien sûr. Et par la médiation du concept qui transcendait toutes ces questions : celui de barbarie. »
 
-*Voilà plus de dix ans que Nicolas Hossard s’emploie, d’abord à l’Université, puis en dehors, à faire émerger l’idée barbare pour repenser la question francophone. * Francophonie&nbsp: une généalogie barbare* est disponible en version papier et en lecture intégrale en ligne.*
+*Voilà plus de dix ans que Nicolas Hossard s’emploie, d’abord à l’Université, puis en dehors, à faire émerger l’idée d’une synthèse entre mémoires postcoloniale et nationale autour d’une autre histoire de la francophonie. * Francophonie&nbsp: une généalogie barbare* est disponible en version papier et en lecture intégrale en ligne.*
 
 <p class="preface-link"><a href="/preface.pdf">Lire la préface →</a></p>
 
