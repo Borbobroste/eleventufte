@@ -176,4 +176,6 @@ article.compact-page img {
 
 .intro {
   font-family: "Inconsolata", monospace;
+  font-size: 0.95rem;
+  text-align: left !important;
 }
