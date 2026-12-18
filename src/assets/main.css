@@ -174,8 +174,17 @@ article.compact-page img {
   margin-bottom: 2rem;
 }
 
+
+.home-title {
+  font-family: "Inconsolata", monospace !important;
+  font-size: 2rem !important;
+  font-weight: normal !important;
+  text-align: left !important;
+  margin-top: 0 !important;
+}
+
 .intro {
-  font-family: "Inconsolata", monospace;
-  font-size: 0.95rem;
+  font-family: "Inconsolata", monospace !important;
+  font-size: 1.4rem;
   text-align: left !important;
 }
