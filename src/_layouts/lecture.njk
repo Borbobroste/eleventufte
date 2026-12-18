@@ -3,12 +3,12 @@ layout: base
 ---
 
 <style>
-  /* Fond clair réservé aux pages de lecture */
+  /* Mode sombre réservé aux pages de lecture */
   html:has(.lecture-page),
   body:has(.lecture-page) {
-    background: #fffff8 !important;
-    color: #111 !important;
-    color-scheme: light;
+    background: #080D1F !important;
+    color: #E2EAF0 !important;
+    color-scheme: dark;
   }
 
   .lecture-page {
@@ -20,8 +20,8 @@ layout: base
   }
 
   .lecture-page h1 {
-    font-family: "Didot HTF6", Georgia, serif;
-    font-weight: 300;
+    font-family: et-book, Georgia, serif;
+    font-weight: normal;
     margin-top: 0 !important;
   }
 
@@ -33,7 +33,7 @@ layout: base
   .lecture-page a,
   .lecture-page a:link,
   .lecture-page a:visited {
-    color: #482C86;
+    color: #B8A2E8;
   }
 
   .lecture-page .pdf-link {
@@ -44,26 +44,26 @@ layout: base
   }
 
   .lecture-page .pdf-link a {
-    color: #777;
+    color: #B8B4C8;
     text-decoration: none;
   }
 
-.lecture-page .signature {
-  width: 55%;
-  margin: 2rem 0 0;
-  text-align: right !important;
-  font-size: 1.4rem;
-  line-height: 2rem;
-  font-style: italic;
-}
-
-@media (max-width: 760px) {
   .lecture-page .signature {
-    width: 100%;
+    width: 55%;
+    margin: 2rem 0 0;
+    text-align: right !important;
+    font-size: 1.4rem;
+    line-height: 2rem;
+    font-style: italic;
   }
-}
 
-/* Supprimer le surlignement des liens dans toute la page */
+  @media (max-width: 760px) {
+    .lecture-page .signature {
+      width: 100%;
+    }
+  }
+
+  /* Supprimer les fonds derrière les liens */
   .lecture-page a,
   .lecture-page a:link,
   .lecture-page a:visited,
@@ -79,13 +79,12 @@ layout: base
     text-shadow: none !important;
   }
 
-  /* Conserver une couleur discrète pour les éléments de navigation */
+  /* Navigation */
   .site-header a,
   footer a {
-    color: #777 !important;
+    color: #B8B4C8 !important;
   }
 
-  /* Menu déroulant */
   .site-menu {
     display: none !important;
   }
