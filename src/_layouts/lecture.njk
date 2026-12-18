@@ -57,7 +57,13 @@ layout: base
   font-style: italic;
 }
 
-  /* Supprimer le surlignement des liens dans toute la page */
+@media (max-width: 760px) {
+  .lecture-page .signature {
+    width: 100%;
+  }
+}
+
+/* Supprimer le surlignement des liens dans toute la page */
   .lecture-page a,
   .lecture-page a:link,
   .lecture-page a:visited,
