@@ -141,3 +141,9 @@ section > p {
 .home-title {
   color:#BFC0C2 ;
 }
+
+/* Accueil toujours en mode sombre */
+body.accueil {
+  background-color: #080D1F !important;
+  color: #E2EAF0 !important;
+}
