@@ -1,0 +1,73 @@
+---
+layout: base
+---
+
+<style>
+  /* Fond clair réservé aux pages de lecture */
+  html:has(.lecture-page),
+  body:has(.lecture-page) {
+    background: #fffff8 !important;
+    color: #111 !important;
+    color-scheme: light;
+  }
+
+  .lecture-page {
+    padding-top: 1rem !important;
+    font-family: et-book, Georgia, serif;
+  }
+
+  .lecture-page p {
+    text-align: justify;
+  }
+
+  .lecture-page h1 {
+    font-family: "Didot HTF6", Georgia, serif;
+    font-weight: 300;
+    margin-top: 0 !important;
+  }
+
+  .lecture-page .subtitle {
+    font-style: italic;
+    margin-bottom: 1.5rem;
+  }
+
+  .lecture-page a,
+  .lecture-page a:link,
+  .lecture-page a:visited {
+    color: #482C86;
+  }
+
+  .lecture-page .pdf-link {
+    text-align: right;
+    margin: 0 0 1.5rem;
+    font-family: Inconsolata, monospace;
+    font-size: .9rem;
+  }
+
+  .lecture-page .pdf-link a {
+    color: #777;
+    text-decoration: none;
+  }
+
+  .lecture-page .signature {
+    text-align: right !important;
+    font-size: 1.4rem;
+    line-height: 2rem;
+    font-style: italic;
+    margin-top: 2rem;
+  }
+</style>
+
+<div class="lecture-page">
+
+  {% if pdf %}
+  <p class="pdf-link">
+    <a href="{{ pdf }}" aria-label="Télécharger le texte en PDF">
+      ▣ PDF
+    </a>
+  </p>
+  {% endif %}
+
+  {{ content | safe }}
+
+</div>
