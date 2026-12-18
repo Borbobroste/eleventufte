@@ -190,3 +190,11 @@ article.compact-page .bio {
 article p {
   text-align: justify;
 }
+
+.home-title {
+  display: block;
+  width: 55%;
+  margin-left: 0;
+  margin-right: 0;
+  text-align: center;
+}
