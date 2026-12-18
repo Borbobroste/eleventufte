@@ -111,19 +111,39 @@
       text-decoration: none !important;
     }
 
-    /* LIEN PDF DISCRET */
+    /* TITRE ET LIEN PDF */
 
-    .pdf-link {
-      text-align: right;
-      margin: .5rem 0 2rem;
-      font-family: Inconsolata, monospace;
-      font-size: .75rem;
-    }
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
 
-    .pdf-link a {
-      text-decoration: none !important;
-      color: #888 !important;
-    }
+.title-row h1 {
+  margin: 0;
+}
+
+.pdf-link {
+  flex-shrink: 0;
+  font-family: Inconsolata, monospace;
+  font-size: .9rem;
+}
+
+.pdf-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  color: #777 !important;
+  text-decoration: none !important;
+}
+
+.pdf-link svg {
+  width: 23px;
+  height: 23px;
+  display: block;
+}
 
     /* PIED DE PAGE */
 
