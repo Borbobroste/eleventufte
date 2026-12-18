@@ -190,3 +190,11 @@ article.compact-page .bio {
 article p {
   text-align: justify;
 }
+
+.intro .home-title {
+  display: inline;
+  font-family: "Inconsolata", monospace;
+  font-size: 1.5rem;
+  font-weight: normal;
+  margin: 0;
+}
