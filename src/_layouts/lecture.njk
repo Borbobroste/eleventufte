@@ -56,6 +56,29 @@ layout: base
     font-style: italic;
     margin-top: 2rem;
   }
+
+/* Supprimer le surlignement des liens dans toute la page */
+.lecture-page a,
+.lecture-page a:link,
+.lecture-page a:visited,
+.site-header a,
+.site-header a:link,
+.site-header a:visited,
+footer a,
+footer a:link,
+footer a:visited {
+  background: none !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+/* Conserver une couleur discrète pour les éléments de navigation */
+.site-header a,
+footer a {
+  color: #777 !important;
+}
+
 </style>
 
 <div class="lecture-page">
