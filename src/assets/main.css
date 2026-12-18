@@ -175,16 +175,18 @@ article.compact-page img {
 }
 
 
+.intro {
+  font-family: "Inconsolata", monospace;
+  font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: left;
+}
+
 .home-title {
   font-family: "Inconsolata", monospace !important;
-  font-size: 2rem !important;
+  font-size: 1.8rem !important;
   font-weight: normal !important;
   text-align: left !important;
   margin-top: 0 !important;
-}
-
-.intro {
-  font-family: "Inconsolata", monospace !important;
-  font-size: 1.25 rem;
-  text-align: left !important;
 }
