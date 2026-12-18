@@ -197,12 +197,12 @@ article p {
 
 .intro .home-title {
   display: inline;
-  font-family: "Inconsolata", monospace !important;
-  font-size: 1.5rem !important;
+  font-family: et-book, Georgia, serif !important;
+  font-variant: small-caps;
+  font-size: inherit !important;
   font-weight: normal;
   line-height: inherit;
   margin: 0;
   padding: 0;
-  text-align: inherit;
-  color: inherit;
+}
 }
