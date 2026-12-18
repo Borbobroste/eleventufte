@@ -111,7 +111,7 @@ section > p {
 .menu-toggle {
   font-family: "Inconsolata", monospace;
   font-size: 2rem !important;
-  color: #B8B4C8 !important;
+  color: #777 !important;
   line-height: 1;
   background: none;
   border: none;
