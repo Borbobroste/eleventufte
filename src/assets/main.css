@@ -192,17 +192,19 @@ article p {
 }
 
 .intro {
+  font-family: et-book, Georgia, serif;
+  font-size: 1.4rem;
+  line-height: 2rem;
   text-align: justify;
 }
 
 .intro .home-title {
   display: inline;
-  font-family: et-book, Georgia, serif !important;
+  font-family: "ET Book", Georgia, serif !important;
   font-variant: small-caps;
-  font-size: inherit !important;
+  font-size: 1.4rem !important;
   font-weight: normal;
   line-height: inherit;
   margin: 0;
   padding: 0;
-}
 }
