@@ -62,8 +62,6 @@ article img {
 .signature {
   text-align: right;
   font-style: italic;
-  width: 100%;
-  box-sizing: border-box;
 }
 
 .site-nav a {
@@ -139,7 +137,6 @@ article img {
 
 .site-nav {
   position: relative;
-  margin-right: 0.8rem;
 }
 
 .site-menu {
@@ -174,14 +171,4 @@ article img {
 
 article.compact-page img {
   margin-bottom: 2rem;
-}
-
-article.compact-page .preface-link {
-  margin
-.lecture-heading .pdf-link a,
-.lecture-heading .pdf-link a:link,
-.lecture-heading .pdf-link a:visited {
-  color: #777 !important;
-  font-weight: normal !important;
-  text-decoration: none !important;
 }
