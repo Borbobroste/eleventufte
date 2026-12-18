@@ -135,3 +135,19 @@ layout: base
   html.lecture-dark .site-brand .site-title {
     color: #482C86 !important;
   }
+
+  </style>
+
+<div class="lecture-page">
+
+  {% if pdf %}
+  <p class="pdf-link">
+    <a href="{{ pdf }}" aria-label="Télécharger le texte en PDF">
+      ▣ PDF
+    </a>
+  </p>
+  {% endif %}
+
+  {{ content | safe }}
+
+</div>
