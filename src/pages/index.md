@@ -5,7 +5,8 @@ permalink: "/"
 bodyClass: accueil
 compact: true
 ---
-
+<div class="home-content">
+  
 <img src="/assets/couverture.png"  
 alt="Couverture de Francophonie : Une généalogie barbare">
 
@@ -32,3 +33,5 @@ J’espérais alors amorcer une réflexion collective apaisée autour d’une au
   <a href="/table-des-matieres.pdf">Table des matières →</a>
   <a href="https://amzn.eu/d/03eizw3q">Commander le livre →</a>
 </p>
+
+</div>
