@@ -205,3 +205,11 @@ article p {
   line-height: 2rem;
   text-align: justify;
 }
+
+.intro {
+  font-family: "Inconsolata", monospace;
+  font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: left;
+}
