@@ -187,4 +187,6 @@ article.compact-page .bio {
   font-weight: 600;
 }
 
-
+article p {
+  text-align: justify;
+}
