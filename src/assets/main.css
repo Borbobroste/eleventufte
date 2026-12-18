@@ -188,36 +188,3 @@ article.compact-page .bio {
 }
 
 
-/* Identité typographique de l'accueil */
-body.accueil .home-content,
-body.accueil .home-content h1,
-body.accueil .home-content p {
-  font-family: "Inconsolata", monospace;
-}
-
-body.accueil .home-content p {
-  text-align: justify;
-}
-
-body.accueil .home-content {
-  font-size: 0.95rem;
-  line-height: 1.5;
-}
-
-@media (min-width: 761px) {
-  body.accueil .home-content {
-    max-width: 1100px;
-    margin-left: auto;
-    margin-right: auto;
-    padding-left: 2rem;
-    padding-right: 2rem;
-  }
-}
-
-@media (min-width: 761px) {
-  body.accueil article {
-    padding-left: 2rem;
-    padding-right: 2rem;
-    box-sizing: border-box;
-  }
-}
