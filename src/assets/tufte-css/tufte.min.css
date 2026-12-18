@@ -165,16 +165,28 @@ body.accueil a:hover {
 }
 
 body:has(.lecture-page) .theme-toggle {
-  display: block !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  font-family: "Inconsolata", monospace;
   font-size: 2rem !important;
+  line-height: 1;
   color: #777 !important;
-  background: none;
+  background: none !important;
   border: none;
   padding: 0;
   margin-right: 0.7rem;
   cursor: pointer;
 }
 
-body:has(.lecture-page) .theme-toggle:hover {
-  color: #482C86 !important;
+body:has(.lecture-page) .theme-toggle:hover,
+body:has(.lecture-page) .theme-toggle:focus,
+body:has(.lecture-page) .theme-toggle:active {
+  color: #777 !important;
+}
+
+body:has(.lecture-page) .theme-toggle:not(:empty) {
+  transform: none;
 }
