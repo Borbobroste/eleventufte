@@ -1,42 +1,41 @@
 <!doctype html>
+
 <html lang="{{ meta.lang }}">
   <head>
     {% include "head.njk" %}
     <link rel="icon" href="/favicon.ico" sizes="any">
-  </head>
-  <body class="{% if permalink == '/' %}accueil{% endif %}">
-
-<header class="site-header">
+  </head>  <body class="{% if permalink == '/' %}accueil{% endif %}"><header class="site-header">
   <div class="site-brand">
     <a href="/" class="site-title">barbarophonie</a>
+    <button class="theme-toggle" type="button" aria-label="Activer le mode sombre" title="Changer le thème">☾</button>
   </div>
 
-<nav class="site-nav">
-  <button class="theme-toggle" type="button" aria-label="Activer le mode sombre" title="Changer le thème">☾</button>
+  <nav class="site-nav">
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
 
-  <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-
-  <div class="site-menu">
-    <a href="/">Accueil</a>
-    <a href="/preface.pdf">Préface</a>
-    <a href="/table-des-matieres.pdf">Table des matières</a>
-    <a href="https://amzn.eu/d/03eizw3q">Le livre</a>
-    <a href="/contact/">Contact</a>
-  </div>
-</nav>
-
+    <div class="site-menu">
+      <a href="/">Accueil</a>
+      <a href="/preface.pdf">Préface</a>
+      <a href="/table-des-matieres.pdf">Table des matières</a>
+      <a href="https://amzn.eu/d/03eizw3q">Le livre</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </nav>
 </header>
 
-    <article class="{% if compact %}compact-page{% endif %}">
-      {% if permalink != "/" %}
-        <h1>{{ title | markdownInline | safe }}</h1>
-        {% if subtitle %}<p class="subtitle">{{ subtitle | markdownInline | safe }}</p>{% endif %}
-      {% endif %}
-      {{ content | safe }}
-    </article>
+<article class="{% if compact %}compact-page{% endif %}">
+  {% if permalink != "/" %}
+    <h1>{{ title | markdownInline | safe }}</h1>
+    {% if subtitle %}
+      <p class="subtitle">{{ subtitle | markdownInline | safe }}</p>
+    {% endif %}
+  {% endif %}
+  {{ content | safe }}
+</article>
 
-    {% include "footer.njk" %}
+{% include "footer.njk" %}
 
-    <script src="/assets/menu.js"></script>
+<script src="/assets/menu.js"></script>
+
   </body>
 </html>
