@@ -213,3 +213,11 @@ body.accueil .home-content {
     padding-right: 2rem;
   }
 }
+
+@media (min-width: 761px) {
+  body.accueil article {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    box-sizing: border-box;
+  }
+}
