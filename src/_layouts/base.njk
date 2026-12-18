@@ -4,52 +4,37 @@
     {% include "head.njk" %}
     <link rel="icon" href="/favicon.ico" sizes="any">
   </head>
-
   <body>
 
-    <header class="site-header">
-      <div class="site-brand">
-        <a href="/" class="site-title">barbarophonie</a>
-      </div>
+<header class="site-header">
+  <div class="site-brand">
+    <a href="/" class="site-title">barbarophonie</a>
+  </div>
 
-      <nav class="site-nav">
-        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+<nav class="site-nav">
+  <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
 
-        <div class="site-menu">
-          <a href="/">Accueil</a>
-          <a href="/preface.pdf">Préface</a>
-          <a href="/table-des-matieres.pdf">Table des matières</a>
-          <a href="https://amzn.eu/d/03eizw3q">Le livre</a>
-          <a href="/contact/">Contact</a>
-        </div>
-      </nav>
-    </header>
+  <div class="site-menu">
+    <a href="/">Accueil</a>
+    <a href="/preface.pdf">Préface</a>
+    <a href="/table-des-matieres.pdf">Table des matières</a>
+    <a href="https://amzn.eu/d/03eizw3q">Le livre</a>
+    <a href="/contact/">Contact</a>
+  </div>
+</nav>
+
+</header>
 
     <article class="{% if compact %}compact-page{% endif %}">
       {% if permalink != "/" %}
-        <div class="lecture-heading">
-          <h1>{{ title | markdownInline | safe }}</h1>
-
-          {% if pdf %}
-            <p class="pdf-link">
-              <a href="{{ pdf }}">Lire en version PDF →</a>
-            </p>
-          {% endif %}
-        </div>
-
-        {% if subtitle %}
-          <p class="subtitle">{{ subtitle | markdownInline | safe }}</p>
-        {% endif %}
+        <h1>{{ title | markdownInline | safe }}</h1>
+        {% if subtitle %}<p class="subtitle">{{ subtitle | markdownInline | safe }}</p>{% endif %}
       {% endif %}
-
       {{ content | safe }}
     </article>
 
     {% include "footer.njk" %}
 
     <script src="/assets/menu.js"></script>
-
   </body>
 </html>
-
-	
