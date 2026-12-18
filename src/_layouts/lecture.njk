@@ -36,9 +36,19 @@ layout: base
     color: #482C86;
   }
 
-  /* Signature */
+  .lecture-page .pdf-link {
+    text-align: right;
+    margin: 0 0 1.5rem;
+    font-family: Inconsolata, monospace;
+    font-size: .9rem;
+  }
+
+  .lecture-page .pdf-link a {
+    color: #777;
+    text-decoration: none;
+  }
+
   .lecture-page .signature {
-    width: 100%;
     text-align: right !important;
     font-size: 1.4rem;
     line-height: 2rem;
@@ -46,7 +56,7 @@ layout: base
     margin-top: 2rem;
   }
 
-  /* Supprimer le surlignement des liens */
+  /* Supprimer le surlignement des liens dans toute la page */
   .lecture-page a,
   .lecture-page a:link,
   .lecture-page a:visited,
@@ -62,7 +72,7 @@ layout: base
     text-shadow: none !important;
   }
 
-  /* Navigation discrète */
+  /* Conserver une couleur discrète pour les éléments de navigation */
   .site-header a,
   footer a {
     color: #777 !important;
@@ -70,5 +80,15 @@ layout: base
 </style>
 
 <div class="lecture-page">
+
+  {% if pdf %}
+  <p class="pdf-link">
+    <a href="{{ pdf }}" aria-label="Télécharger le texte en PDF">
+      ▣ PDF
+    </a>
+  </p>
+  {% endif %}
+
   {{ content | safe }}
+
 </div>
