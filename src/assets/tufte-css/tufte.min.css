@@ -159,15 +159,16 @@ body.accueil a:hover {
   text-shadow: none !important;
 }
 
-/* Bouton de thème : centré dans l'en-tête */
-body:not(.accueil) .site-header {
-  position: relative;
+/* Bouton de thème à côté du nom du site */
+body:has(.lecture-page) .site-brand {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.6rem;
 }
 
-body:not(.accueil) .theme-toggle {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
+body:has(.lecture-page) .theme-toggle {
+  display: block !important;
   font-size: 1.2rem !important;
   color: #777 !important;
   background: none;
@@ -176,6 +177,11 @@ body:not(.accueil) .theme-toggle {
   cursor: pointer;
 }
 
-body:not(.accueil) .theme-toggle:hover {
+body:has(.lecture-page) .theme-toggle:hover {
   color: #482C86 !important;
+}
+
+/* Masquer le bouton ailleurs */
+body:not(:has(.lecture-page)) .theme-toggle {
+  display: none !important;
 }
