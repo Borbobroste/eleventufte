@@ -166,7 +166,7 @@ body.accueil a:hover {
 
 body:has(.lecture-page) .theme-toggle {
   display: block !important;
-  font-size: 1.8rem !important;
+  font-size: 2rem !important;
   color: #777 !important;
   background: none;
   border: none;
