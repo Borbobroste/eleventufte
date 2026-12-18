@@ -186,3 +186,13 @@ article.compact-page .bio {
 .index-links a {
   font-weight: 600;
 }
+
+
+/* Identité typographique de l'accueil */
+body.accueil .home-content {
+  font-family: "Inconsolata", monospace;
+}
+
+body.accueil .home-content h1 {
+  font-family: "Inconsolata", monospace;
+}
