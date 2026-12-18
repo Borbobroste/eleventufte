@@ -147,3 +147,14 @@ body.accueil {
   background-color: #080D1F !important;
   color: #E2EAF0 !important;
 }
+
+/* Supprimer les fonds clairs derrière les liens de l'accueil */
+body.accueil a,
+body.accueil a:link,
+body.accueil a:visited,
+body.accueil a:hover {
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
