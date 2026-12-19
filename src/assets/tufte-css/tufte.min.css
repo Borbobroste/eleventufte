@@ -193,3 +193,8 @@ body:has(.lecture-page) .theme-toggle:focus,
 body:has(.lecture-page) .theme-toggle:active {
   color: #777 !important;
 }
+
+.lecture-page .sidenote-number:after {
+  font-family: et-book, Georgia, serif;
+  font-weight: 700;
+}
