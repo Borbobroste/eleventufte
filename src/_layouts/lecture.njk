@@ -16,8 +16,16 @@ layout: base
   }
 
   .lecture-page p {
-    text-align: justify;
-  }
+  text-align: justify;
+}
+
+/* Sidenotes : justification et césures */
+.lecture-page .sidenote,
+.lecture-page .marginnote {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
 
   .lecture-page h1 {
     font-family: et-book, Georgia, serif;
