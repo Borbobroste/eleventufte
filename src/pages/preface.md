@@ -33,7 +33,7 @@ Mais la barbarie poétique, nous le verrons, fut, dès son origine, la mise en b
 
 Voici donc comment non pas « imaginer un destin littéraire au rap français », comme le suggère Louisa Yousfi, mais retrouver, à travers la grande tradition barbare, le code poétique qui coule en lui.
 
-Renouer le fil historique barbare à l’intérieur de la sphère civilisationnelle et linguistique franco-francophone, c’est, en se défaisant des catégories critiques de la domination, comprendre que la tradition barbare-francophone est généalogiquement intégrée à la littérature « française » et ainsi ressentir, dans toute sa profondeur, le drame poétique qui fut celui de Kateb Yacine au moment de l’indépendance algérienne. Il y a là matière, comme l’écrivait le poète dans *Nedjma*, à « vérifier nos origines pour réaliser un bilan de faillite, ou tenter une réconciliation ».
+Renouer le fil historique barbare à l’intérieur de la sphère civilisationnelle et linguistique franco-francophone, c’est, en se défaisant des catégories critiques, elles-mêmes impériales, de la domination, comprendre que la tradition barbare-francophone est généalogiquement intégrée à la littérature « française » et ainsi ressentir, dans toute sa profondeur, le drame poétique qui fut celui de Kateb Yacine au moment de l’indépendance algérienne. Il y a là matière, comme l’écrivait le poète dans *Nedjma*, à « vérifier nos origines pour réaliser un bilan de faillite, ou tenter une réconciliation ».
 
 Ce livre entreprend de refaire la généalogie d’une question d’histoire littéraire qui, parce qu’elle réfléchit le fonctionnement politique et impérial d’une nation dont le rapport à l’altérité se résout précisément dans la littérature, exige un consensus critique et historiographique plus juste.
 
