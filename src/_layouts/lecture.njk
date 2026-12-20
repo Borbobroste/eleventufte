@@ -146,15 +146,15 @@ layout: base
 
 .lecture-page .preface-epigraph {
   width: 55%;
-  margin: 3rem 10% 4rem auto;
-  font-size: .9em;
-  line-height: 1.25;
+  margin: 3rem 18% 4rem auto;
+  font-size: .95em;
+  line-height: 1.15;
 }
 
 .lecture-page .preface-epigraph > p {
-  text-align: left !important;
+  text-align: justify !important;
   font-size: inherit !important;
-  line-height: 1.25 !important;
+  line-height: 1.15 !important;
   margin: 0 0 .4rem !important;
   padding: 0 !important;
   text-indent: 0 !important;
@@ -163,7 +163,22 @@ layout: base
 .lecture-page .preface-epigraph .attribution {
   text-align: center;
   font-size: inherit;
-  line-height: 1.25;
+  line-height: 1.15;
+}
+
+.lecture-page .preface-epigraph .attribution span {
+  font-variant: small-caps;
+}
+
+.lecture-page .preface-epigraph cite {
+  font-style: italic;
+}
+
+@media (max-width: 760px) {
+  .lecture-page .preface-epigraph {
+    width: 55%;
+    margin-right: 18%;
+  }
 }
 
   </style>
