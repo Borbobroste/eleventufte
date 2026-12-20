@@ -147,16 +147,17 @@ layout: base
 .preface-epigraph {
   width: 55%;
   margin: 3rem 0 4rem auto;
-  font-size: .9em;
+  font-size: .85em;
   line-height: 1.5;
 }
 
-.preface-epigraph > p {
-  text-align: justify;
-  margin-bottom: .6rem;
+.lecture-page .preface-epigraph > p {
+  text-align: justify !important;
+  font-size: inherit !important;
+  margin: 0 0 .6rem;
 }
 
-.preface-epigraph .attribution {
+.lecture-page .preface-epigraph .attribution {
   text-align: center;
   font-size: inherit;
   line-height: 1.5;
@@ -168,12 +169,6 @@ layout: base
 
 .preface-epigraph cite {
   font-style: italic;
-}
-
-@media (max-width: 760px) {
-  .preface-epigraph {
-    width: 80%;
-  }
 }
 
   </style>
