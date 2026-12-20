@@ -44,18 +44,6 @@ layout: base
     color: #482C86;
   }
 
-  .lecture-page .pdf-link {
-    text-align: right;
-    margin: 0 0 1.5rem;
-    font-family: Inconsolata, monospace;
-    font-size: .9rem;
-  }
-
-  .lecture-page .pdf-link a {
-    color: #777;
-    text-decoration: none;
-  }
-
   .lecture-page .signature {
     width: 55%;
     margin: 2rem 0 0;
@@ -147,14 +135,6 @@ layout: base
   </style>
 
 <div class="lecture-page">
-
-  {% if pdf %}
-  <p class="pdf-link">
-    <a href="{{ pdf }}" aria-label="Télécharger le texte en PDF">
-      ▣ PDF
-    </a>
-  </p>
-  {% endif %}
 
   {{ content | safe }}
 
