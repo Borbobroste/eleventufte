@@ -144,7 +144,8 @@ layout: base
     color: #482C86 !important;
   }
 
-.preface-epigraph {
+/* Épigraphe de la préface */
+.lecture-page .preface-epigraph {
   width: 55%;
   margin: 3rem 0 4rem auto;
   font-size: .85em;
@@ -152,23 +153,30 @@ layout: base
 }
 
 .lecture-page .preface-epigraph > p {
-  text-align: justify !important;
   font-size: inherit !important;
-  margin: 0 0 .6rem;
+  text-align: justify !important;
+  margin: 0 0 .6rem !important;
 }
 
 .lecture-page .preface-epigraph .attribution {
-  text-align: center;
+  width: 100%;
+  text-align: center !important;
   font-size: inherit;
   line-height: 1.5;
 }
 
-.preface-epigraph .attribution span {
+.lecture-page .preface-epigraph .attribution span {
   font-variant: small-caps;
 }
 
-.preface-epigraph cite {
+.lecture-page .preface-epigraph cite {
   font-style: italic;
+}
+
+@media (max-width: 760px) {
+  .lecture-page .preface-epigraph {
+    width: 80%;
+  }
 }
 
   </style>
