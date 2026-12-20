@@ -144,9 +144,11 @@ layout: base
     color: #482C86 !important;
   }
 
+/* Épigraphe */
 .lecture-page .preface-epigraph {
   width: 55%;
   margin: 3rem 0 4rem auto;
+  transform: translateX(4%);
   font-size: .95em;
   line-height: 1.15;
 }
@@ -161,9 +163,15 @@ layout: base
 }
 
 .lecture-page .preface-epigraph .attribution {
-  text-align: center;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: center !important;
   font-size: inherit;
   line-height: 1.15;
+  transform: none;
+  box-sizing: border-box;
 }
 
 .lecture-page .preface-epigraph .attribution span {
@@ -174,15 +182,11 @@ layout: base
   font-style: italic;
 }
 
-.lecture-page .preface-epigraph {
-  transform: translateX(4%);
-}
-
-.lecture-page .preface-epigraph .attribution {
-  width: 100%;
-  text-align: center;
-  margin-left: 0;
-  padding: 0;
+@media (max-width: 760px) {
+  .lecture-page .preface-epigraph {
+    width: 75%;
+    margin-right: 0;
+  }
 }
 
   </style>
