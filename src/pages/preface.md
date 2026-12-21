@@ -7,14 +7,22 @@ pdf: "/preface.pdf"
 ---
 
 <div class="preface-epigraph">
-  <p>
-    Hospitaliers, protecteurs de l’étranger,<br>
-    les Français lui passent même la vérité<br>
-    qui les blesse.
-  </p>
+  <div class="epigraph-quote">
+    <div class="epigraph-first">« Hospitaliers, protecteurs de l’étranger,</div>
+    <div class="epigraph-second">
+      <span>les</span>
+      <span>Français</span>
+      <span>lui</span>
+      <span>passent</span>
+      <span>même</span>
+      <span>la</span>
+      <span>vérité</span>
+    </div>
+    <div class="epigraph-third">qui les blesse. »</div>
+  </div>
   <div class="epigraph-source">
-    <span class="author">Julie à Saint-Preux</span>
-    <cite>La Nouvelle Héloïse</cite>
+    <span class="author">Julie à Saint-Preux,</span>
+    <cite>La Nouvelle Héloïse.</cite>
   </div>
 </div>
 
