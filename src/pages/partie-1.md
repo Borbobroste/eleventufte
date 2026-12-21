@@ -1,6 +1,6 @@
 ---
-title: "Préface"
-subtitle: "Francophonie : une généalogie barbare"
+title: "Penser la francophonie par la barbarie"
+subtitle: "Une autre histoire littéraire"
 permalink: "/partie-1/"
 layout: "lecture.njk"
 ---
