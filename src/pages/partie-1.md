@@ -1,5 +1,5 @@
 ---
-title: "Penser la francophonie par la barbarie"
+title: "I. Penser la francophonie par la barbarie"
 subtitle: "Une autre histoire littéraire"
 permalink: "/partie-1/"
 layout: "lecture.njk"
