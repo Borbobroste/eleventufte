@@ -1,15 +1,9 @@
 ---
-
-layout: lecture
-
-title: "Penser la francophonie par la barbarie"
-
-subtitle: "Une autre histoire littéraire"
-
-permalink: /livre/partie-1/
-
+title: "Préface"
+subtitle: "Francophonie : une généalogie barbare"
+permalink: "/preface/"
+layout: "lecture.njk"
 ---
-
 
 <div class="part-opening">
 
