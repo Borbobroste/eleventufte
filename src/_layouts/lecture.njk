@@ -132,6 +132,46 @@ layout: base
     color: #482C86 !important;
   }
 
+/* Épigraphe */
+.lecture-page .preface-epigraph {
+  width: max-content;
+  max-width: 100%;
+  margin: 0 0 2.5rem auto;
+  font-size: .9em;
+  line-height: 1.25;
+}
+
+.lecture-page .epigraph-quote {
+  display: grid;
+  grid-template-columns: max-content;
+}
+
+.lecture-page .epigraph-first,
+.lecture-page .epigraph-third {
+  text-align: left;
+}
+
+.lecture-page .epigraph-second {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.lecture-page .epigraph-source {
+  text-align: center;
+  margin-top: .5rem;
+  font-size: 1em;
+}
+
+.lecture-page .epigraph-source .author {
+  font-variant: small-caps;
+}
+
+.lecture-page .epigraph-source cite {
+  font-size: inherit;
+}
+
   </style>
 
 <div class="lecture-page">
