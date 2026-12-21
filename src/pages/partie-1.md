@@ -7,20 +7,6 @@ layout: "lecture.njk"
 
 <div class="part-opening">
 
-
-# I
-
-
-## Penser la francophonie par la barbarie
-
-
-*Une autre histoire littéraire*
-
-
-</div>
-
-
-
 ## Un chapitre clos
 
 Sans doute y a-t-il, dans le parti pris de ­tracer la g­ énéalogie « barbare » du concept de ­francophonie, une dimension non pas tant de provocation que d’inactualité. D’abord par la ­r éactivation proprement ­littéraire d’un mot que la seconde moitié du xx e siècle aura fini de renvoyer à un monolithisme ­s émantique en lui-même f­ortement moral et p ­ olitique ; a ­ ussi parce que, liés à la mythologie romantique et ­révolutionnaire, p ­ eut-être également à la suprématie désormais révolue de la poésie, la posture et le ­motif barbares ont pratiquement disparu de la production écrite contemporaine de langue française et n’ont, dans un champ littéraire « ­francophone » aux contours récents, jamais fait l’objet d’une étude ­s ystématique par la critique ­générale­ ou spécialisée.
