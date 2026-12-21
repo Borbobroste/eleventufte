@@ -20,12 +20,12 @@
 
   </nav>  
 </header>  <article class="{% if compact %}compact-page{% endif %}">  
-  {% if permalink != "/" %}  
-    <h1>{{ title | markdownInline | safe }}</h1>  
-    {% if subtitle %}  
-      <p class="subtitle">{{ subtitle | markdownInline | safe }}</p>  
-    {% endif %}  
-  {% endif %}  
+  {% if permalink != "/" and permalink != "/preface/" %}
+  <h1>{{ title | markdownInline | safe }}</h1>
+  {% if subtitle %}
+    <p class="subtitle">{{ subtitle | markdownInline | safe }}</p>
+  {% endif %}
+{% endif %}
   {{ content | safe }}  
 </article>  {% include "footer.njk" %}
 
