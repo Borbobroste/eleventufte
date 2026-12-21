@@ -25,12 +25,38 @@
 </header>
 
 <article class="{% if compact %}compact-page{% endif %}">
+
+  {% if permalink == "/preface/" %}
+    <div class="lecture-page">
+      <div class="preface-epigraph">
+        <div class="epigraph-quote">
+          <div class="epigraph-first">« Hospitaliers, protecteurs de l’étranger,</div>
+          <div class="epigraph-second">
+            <span>les</span>
+            <span>Français</span>
+            <span>lui</span>
+            <span>passent</span>
+            <span>même</span>
+            <span>la</span>
+            <span>vérité</span>
+          </div>
+          <div class="epigraph-third">qui les blesse. »</div>
+        </div>
+        <div class="epigraph-source">
+          <span class="author">Julie à Saint-Preux,</span>
+          <cite>La Nouvelle Héloïse.</cite>
+        </div>
+      </div>
+    </div>
+  {% endif %}
+
   {% if permalink != "/" %}
     <h1>{{ title | markdownInline | safe }}</h1>
     {% if subtitle %}
       <p class="subtitle">{{ subtitle | markdownInline | safe }}</p>
     {% endif %}
   {% endif %}
+
   {{ content | safe }}
 </article>
 
