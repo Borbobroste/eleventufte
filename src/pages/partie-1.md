@@ -1,7 +1,7 @@
 ---
 title: "Préface"
 subtitle: "Francophonie : une généalogie barbare"
-permalink: "/preface/"
+permalink: "/partie-1/"
 layout: "lecture.njk"
 ---
 
