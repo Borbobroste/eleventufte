@@ -19,7 +19,23 @@
 </div>
 
   </nav>  
-</header>  <article class="{% if compact %}compact-page{% endif %}">  
+</header>  <article class="{% if compact %}compact-page{% endif %}">
+  {% if permalink == "/preface/" %}
+    <div class="epigraph">
+      <blockquote>
+        <p>
+          « Hospitaliers, protecteurs de l’étranger,
+          les Français lui passent même la vérité
+          qui les blesse. »
+        </p>
+        <footer>
+          Julie à Saint-Preux,
+          <cite>La Nouvelle Héloïse</cite>.
+        </footer>
+      </blockquote>
+    </div>
+  {% endif %}
+
   {% if permalink != "/" %}
   <h1>{{ title | markdownInline | safe }}</h1>
   {% if subtitle %}
