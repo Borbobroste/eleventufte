@@ -20,23 +20,38 @@
 
   </nav>  
 </header>  <article class="{% if compact %}compact-page{% endif %}">
-  
 
   {% if permalink == "/preface/" %}
-  {{ content | safe }}
-{% endif %}
-
-{% if permalink != "/" %}
-  <h1>{{ title | markdownInline | safe }}</h1>
-  {% if subtitle %}
-    <p class="subtitle">{{ subtitle | markdownInline | safe }}</p>
+    <div class="epigraph">
+      <blockquote>
+        <p>
+          « Hospitaliers, protecteurs de l’étranger,
+          les Français lui passent même la vérité
+          qui les blesse. »
+        </p>
+        <footer>
+          Julie à Saint-Preux,
+          <cite>La Nouvelle Héloïse</cite>.
+        </footer>
+      </blockquote>
+    </div>
   {% endif %}
-{% endif %}
 
-{% if permalink != "/preface/" %}
+  {% if permalink != "/" %}
+    <h1>{{ title | markdownInline | safe }}</h1>
+    {% if subtitle %}
+      <p class="subtitle">{{ subtitle | markdownInline | safe }}</p>
+    {% endif %}
+  {% endif %}
+
   {{ content | safe }}
-{% endif %}
-</article>  {% include "footer.njk" %}
 
-<script src="/assets/menu.js"></script>  <script src="/assets/theme.js"></script>    </body>  
+</article>
+
+{% include "footer.njk" %}
+
+<script src="/assets/menu.js"></script>
+<script src="/assets/theme.js"></script>
+</body>
 </html>
+
