@@ -22,13 +22,20 @@
 </header>  <article class="{% if compact %}compact-page{% endif %}">
   
 
-  {% if permalink != "/" %}
+  {% if permalink == "/preface/" %}
+  {{ content | safe }}
+{% endif %}
+
+{% if permalink != "/" %}
   <h1>{{ title | markdownInline | safe }}</h1>
   {% if subtitle %}
     <p class="subtitle">{{ subtitle | markdownInline | safe }}</p>
   {% endif %}
 {% endif %}
-  {{ content | safe }}  
+
+{% if permalink != "/preface/" %}
+  {{ content | safe }}
+{% endif %}
 </article>  {% include "footer.njk" %}
 
 <script src="/assets/menu.js"></script>  <script src="/assets/theme.js"></script>    </body>  
