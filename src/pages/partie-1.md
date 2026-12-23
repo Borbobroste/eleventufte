@@ -4,7 +4,7 @@ subtitle: "Une autre histoire littéraire"
 permalink: "/partie-1/"
 layout: "lecture.njk"
 ---
-## Un chapitre clos
+<p style="text-align: center;"><em>Un chapitre clos</em></p>
 
 *Sans doute y a-t-il, dans le parti pris de ­tracer la g­énéalogie « barbare » du concept de ­francophonie, une dimension non pas tant de provocation que d’inactualité. D’abord par la ­réactivation proprement ­littéraire d’un mot que la seconde moitié du xxe siècle aura fini de renvoyer à un monolithisme ­sémantique en lui-même f­ortement moral et politique ; aussi parce que, liés à la mythologie romantique et ­révolutionnaire, peut-être également à la suprématie désormais révolue de la poésie, la posture et le ­motif barbares ont pratiquement disparu de la production écrite contemporaine de langue française et n’ont, dans un champ littéraire « ­francophone » aux contours récents, jamais fait l’objet d’une étude ­systématique par la critique ­générale­ ou spécialisée.*
 
