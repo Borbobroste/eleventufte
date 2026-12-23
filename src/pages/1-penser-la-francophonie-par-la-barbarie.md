@@ -27,7 +27,7 @@ On pourrait réfléchir à cette transposition de la barbarie «&nbsp;réelle&nb
 
 De la bouche – et l’œil – avalant le monde à la voix déglutissant une parole incompréhensible ou comme purement sonore et visuelle, on voit ­comment ­communiquent barbarie et oralité, mais aussi image, trois termes reliés souterrainement par l’idée de ­«&nbsp;profane&nbsp;», ce en quoi la barbarie est aussi une quintessence de cet art profane à part ­entière qu’est la ­littérature.
 
-## «&nbsp;Francophone&nbsp;» = «&nbsp;barbare&nbsp;» ?
+## « <em>Francophone</em> » <span class="signe-egal">=</span> « <em>barbare</em> » ?</h2>
 
 Si le motif barbare a déjà été largement étudié dans la littérature dite «&nbsp;française&nbsp;», il a pu acquérir une signification nouvelle, et comme une dimension ­supplémentaire, avec l’avènement des littératures dites «&nbsp;francophones&nbsp;», qui se sont, au fond, du point de vue critique, entièrement constituées sur un mot, «&nbsp;francophone&nbsp;», concentrant en lui-même tous les débats, tous les soupçons, toute la ­difficulté, mais ­aussi, par là, toute la richesse discursive qui entourent la délicate définition de ces littératures, dont il est à peu près convenu de dire qu’elles sont écrites en français, mais hors du strict cadre national français (ce qui tolère néanmoins les littératures dites «&nbsp;migrantes&nbsp;» ou encore les littératures d’«&nbsp;Outre-mer&nbsp;»).
 
