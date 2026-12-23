@@ -193,3 +193,8 @@ body:has(.lecture-page) .theme-toggle:focus,
 body:has(.lecture-page) .theme-toggle:active {
   color: #777 !important;
 }
+
+.signe-egal {
+  display: inline-block;
+  transform: translateY(0.04em);
+}
