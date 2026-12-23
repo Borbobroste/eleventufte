@@ -196,5 +196,5 @@ body:has(.lecture-page) .theme-toggle:active {
 
 .signe-egal {
   display: inline-block;
-  transform: translateY(0.04em);
+  transform: translateY(0.06em);
 }
