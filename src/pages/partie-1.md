@@ -5,10 +5,8 @@ permalink: "/partie-1/"
 layout: "lecture.njk"
 ---
 <figure>
-  <img
-    src="/assets/DOMAINE_COLONIAL_FRANCE.jpg"
-    alt="Carte du domaine colonial de la France et de ses productions, 1911."
-  >
+  <img src="/assets/DOMAINE_COLONIAL_FRANCE.jpg"
+       alt="Carte du domaine colonial de la France et de ses productions, 1911.">
   <figcaption>
     Joseph Forest, <em>Domaine colonial de la France et ses productions</em>, 1911.
   </figcaption>
