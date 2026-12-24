@@ -198,3 +198,14 @@ body:has(.lecture-page) .theme-toggle:active {
   display: inline-block;
   transform: translateY(0.09em);
 }
+
+/* Couverture de la page d'accueil */
+body.accueil img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 35vh;
+  object-fit: contain;
+  margin: 0 auto 1.5rem;
+}
