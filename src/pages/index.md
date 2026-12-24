@@ -6,8 +6,9 @@ bodyClass: accueil
 compact: true
 ---
 
-<img src="/assets/couverture.png"
-alt="Couverture de Francophonie : Une généalogie barbare">
+<img class="home-cover"
+     src="/assets/couverture.png"
+     alt="Couverture de Francophonie : une généalogie barbare">
 
 <h1 class="home-title">Qu’est-ce que la francophonie ?</h1>
 
