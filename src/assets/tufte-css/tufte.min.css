@@ -212,8 +212,9 @@ body.accueil img {
 
 /* Accueil : élargir la colonne sur tablette en paysage */
 @media (min-width: 761px) {
-  body.accueil .lecture-page {
-    max-width: 760px;
+  body.accueil article.compact-page {
+    width: 80%;
+    max-width: 900px;
     margin-left: auto;
     margin-right: auto;
   }
