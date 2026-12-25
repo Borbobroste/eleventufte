@@ -224,3 +224,8 @@ p.citation-longue {
   font-weight: 700;
   font-size: 0.85rem;
 }
+
+sup {
+  line-height: 0;
+  vertical-align: 0.3em;
+}
