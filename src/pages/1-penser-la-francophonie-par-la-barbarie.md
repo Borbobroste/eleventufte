@@ -75,14 +75,3 @@ Il serait ainsi peut-être plus adéquat de déplacer la caractérisation «&nbs
 
 4. La barbarie, par le vecteur privilégié de la voix, permet ainsi d’étendre le concept de francophonie à toute pratique littéraire en langue française plaçant la voix comme modèle de l’écriture, et donc de penser ensemble, par exemple, la «&nbsp;langue parlée&nbsp;» et «&nbsp;langue-geste&nbsp;» de C-F. Ramuz, le «&nbsp;blablabla&nbsp;» romanesque d’A. Kourouma, «&nbsp;la petite musique&nbsp;» de L-F. Céline, les *Chants* du Montévidéen Isidore Ducasse, la quête de «&nbsp;l’originelle matière de la Voix&nbsp;» de P. Chamoiseau, et même les formes orales et musicales modernes de littérature, comme le rap «&nbsp;français&nbsp;», qui participe avec éclat d’un renouveau massif du code poétique barbare.
 
-
-## Notes
-
-
-1. J-P. Richard, «&nbsp;Rimbaud ou la poésie du devenir&nbsp;», dans *Poésie et profondeur* (1955), Paris, Seuil, «&nbsp;Points Essais&nbsp;», 1976, p. 214.
-
-2. É. Glissant, *Poétique de la Relation*, op. cit., p. 128. 2. Platon, *Le Politique*, Paris, GF Flammarion, 2003, p. 87.
-
-3. Entretien de 1967, document d’archive cité dans «&nbsp;Kateb Yacine, le poète errant (1929-1989)&nbsp;», *Une vie, une œuvre*, France Culture, 19 mars 1998. C’est d’abord ainsi, en poète, qu’il faut comprendre le désormais fameux «&nbsp;Rester barbare&nbsp;» que Louisa Yousfi a séparé du reste de la citation de Kateb Yacine.
-
-4. «&nbsp;Pourquoi, dans le champ de la critique spécialisée, cette mise à distance de l’analogon français au profit de l’analogon étranger&nbsp;? L’explication se trouve probablement dans la tension qui affecte le rapport littérature française/littérature francophone, et que ravive encore la mémoire coloniale.&nbsp;» (B. Chikhi, «&nbsp;Motifs et effets proustiens&nbsp;: une leçon de polyphonie dans le roman francophone du Maghreb&nbsp;», dans *Marcel Proust aujourd’hui*, Amsterdam/New York, Rodopi, 2003, p. 119)
