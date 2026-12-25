@@ -217,3 +217,8 @@ p.citation-longue {
   margin-left: 1.5em;
   margin-right: 1.5em;
 }
+
+.note-ref {
+  font-family: "Inconsolata", monospace;
+  font-weight: 500;
+}
