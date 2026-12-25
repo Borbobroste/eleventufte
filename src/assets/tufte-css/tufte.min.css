@@ -210,3 +210,15 @@ body.accueil img {
   margin: 0 auto 1.5rem;
 }
 
+/* Citations longues */
+blockquote.citation-longue {
+  font-size: 18px;
+  font-style: normal;
+  line-height: 1.7;
+}
+
+blockquote.citation-longue p {
+  font-size: inherit;
+  font-style: normal;
+  line-height: inherit;
+}
