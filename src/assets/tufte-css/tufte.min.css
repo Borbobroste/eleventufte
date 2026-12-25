@@ -210,3 +210,10 @@ body.accueil img {
   margin: 0 auto 1.5rem;
 }
 
+p.citation-longue {
+  font-size: 18px;
+  line-height: 1.4;
+  font-style: normal;
+  margin-left: 1.5em;
+  margin-right: 1.5em;
+}
