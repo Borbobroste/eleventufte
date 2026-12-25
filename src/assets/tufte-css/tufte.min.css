@@ -218,7 +218,7 @@ p.citation-longue {
   margin-right: 1.5em;
 }
 
-.note-ref {
+.lecture-page label.sidenote-number::after {
   font-family: "Inconsolata", monospace;
   font-weight: 500;
 }
