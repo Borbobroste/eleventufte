@@ -13,7 +13,7 @@ compact: true
 <h1 class="home-title">Qu’est-ce que la francophonie ?</h1>
 
 <p class="intro">
-Voilà plus de dix ans que Nicolas Hossard s’emploie à faire émerger l’idée barbare pour repenser la question francophone par une autre histoire littéraire. <em>Francophonie&nbsp;: une généalogie barbare</em> est disponible en version imprimée et en lecture intégrale sur ce site.
+Voilà plus de dix ans que Nicolas Hossard s’emploie à faire connaître l’idée barbare pour repenser la question francophone par une autre histoire littéraire. <em>Francophonie&nbsp;: une généalogie barbare</em> est disponible en version imprimée et en lecture intégrale sur ce site.
 </p>
 
 <p class="preface-link"><a href="/preface">Lire la préface →</a></p>
