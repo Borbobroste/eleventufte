@@ -229,3 +229,8 @@ sup {
   line-height: 0;
   vertical-align: 0.2em;
 }
+
+.lecture-page p.preface-link {
+  width: 100%;
+  text-align: center;
+}
