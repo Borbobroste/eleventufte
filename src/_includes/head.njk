@@ -2,22 +2,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>
 {% if page.url == "/" %}
-barbarophonie | une autre histoire littéraire de la francophonie
+{% set seoTitle = "barbarophonie | une autre histoire littéraire de la francophonie" %}
+{% set seoDescription = "Une autre histoire littéraire de la francophonie. Découvrez le livre Francophonie : une généalogie barbare, de Nicolas Hossard." %}
 {% else %}
-{{ title }} — Francophonie : une généalogie barbare
+{% set seoTitle = title ~ " — Francophonie : une généalogie barbare" %}
+{% if description %}
+{% set seoDescription = description %}
+{% else %}
+{% set seoDescription = title ~ " — Francophonie : une généalogie barbare, de Nicolas Hossard." %}
 {% endif %}
-</title>
+{% endif %}
 
-<meta name="description"
-content="{% if page.url == '/preface/' %}
-Préface de Francophonie : une généalogie barbare, de Nicolas Hossard. Une autre histoire littéraire de la francophonie, de la barbarie poétique et de la littérature française.
-{% elif page.url == '/' %}
-Une autre histoire littéraire de la francophonie. Découvrez le livre Francophonie : une généalogie barbare, de Nicolas Hossard.
-{% else %}
-{{ title }} — Francophonie : une généalogie barbare, de Nicolas Hossard.
-{% endif %}">
+<title>{{ seoTitle }}</title>
+<meta name="description" content="{{ seoDescription }}">
 
 <link rel="canonical" href="https://barbarophonie.fr{{ page.url }}">
 <link type="application/atom+xml" rel="alternate" href="{{ meta.url }}/feed.xml" title="{{ meta.title }}">
