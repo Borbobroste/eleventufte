@@ -5,7 +5,9 @@ permalink: "/preface/"
 layout: "lecture.njk"
 ---
 
-«&nbsp;<span class="small-caps">Qu’est-ce que la francophonie&nbsp;?</span>&nbsp;» était notre grande question de littérature, mais la profusion de discours autour d’un terme dont le sens se dérobait avait fini par produire une forme d’inintelligibilité du concept, en grande partie due à l’impossibilité, théorisée et affirmée, de produire de l’historicité, c’est-à-dire, ici, une histoire littéraire. Que voulait donc dire ce mot critiqué par beaucoup pour son «&nbsp;néocolonialisme&nbsp;»&nbsp;? Comment penser ensemble les débats sur la «&nbsp;francophonie&nbsp;», ceux sur l’identité «&nbsp;française&nbsp;» dans lesquels ils s’inscrivaient en négatif, la révolution, la colonisation, le monde «&nbsp;postcolonial&nbsp;», les rapports entre centre et périphérie, la modernité poétique et politique, la langue française, l’oralité, le rap&nbsp;?
+«&nbsp;<span class="small-caps">Qu’est-ce que la francophonie&nbsp;?</span>&nbsp;» était notre grande question de littérature, mais la profusion de discours autour d’un terme dont le sens se dérobait avait fini par produire une forme d’inintelligibilité du concept, en grande partie due à l’impossibilité, théorisée et affirmée, de produire de l’historicité, c’est-à-dire, ici, une histoire littéraire.
+
+Que voulait donc dire ce mot critiqué par beaucoup pour son «&nbsp;néocolonialisme&nbsp;»&nbsp;? Comment penser ensemble les débats sur la «&nbsp;francophonie&nbsp;», ceux sur l’identité «&nbsp;française&nbsp;» dans lesquels ils s’inscrivaient en négatif, la révolution, la colonisation, le monde «&nbsp;postcolonial&nbsp;», les rapports entre centre et périphérie, la modernité poétique et politique, la langue française, l’oralité, le rap&nbsp;?
 
 Par la littérature, bien sûr. Et par la médiation du concept qui transcendait toutes ces questions&nbsp;: celui de barbarie.
 
