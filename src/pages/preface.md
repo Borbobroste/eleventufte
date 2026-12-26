@@ -1,6 +1,7 @@
 ---
 title: "Préface"
 subtitle: "Francophonie : une généalogie barbare"
+description: "Préface de *Francophonie : une généalogie barbare*, de Nicolas Hossard."
 permalink: "/preface/"
 layout: "lecture.njk"
 ---
