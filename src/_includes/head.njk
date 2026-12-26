@@ -1,12 +1,11 @@
 <!-- Required meta tags -->
-{% set metaTitle = page.title or meta.title %}
-{% set metaDescription = page.subtitle or meta.subtitle %}
-
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>barbarophonie | une autre histoire littéraire de la francophonie</title>
-<meta name="description" content="Une autre histoire littéraire de la francophonie. Découvrez le livre Francophonie : une généalogie barbare, de Nicolas Hossard.">
+<title>{% if page.url == "/" %}barbarophonie | une autre histoire littéraire de la francophonie{% else %}{{ page.title }} — Francophonie : une généalogie barbare{% endif %}</title>
+
+<meta name="description" content="{% if page.url == '/preface/' %}Préface de Francophonie : une généalogie barbare, de Nicolas Hossard. Une autre histoire littéraire de la francophonie, de la barbarie poétique et de la littérature française.{% elif page.url == '/' %}Une autre histoire littéraire de la francophonie. Découvrez le livre Francophonie : une généalogie barbare, de Nicolas Hossard.{% else %}{{ page.title }} — Francophonie : une généalogie barbare, de Nicolas Hossard.{% endif %}">
+
 <link rel="canonical" href="https://barbarophonie.fr{{ page.url }}">
 <link type="application/atom+xml" rel="alternate" href="{{ meta.url }}/feed.xml" title="{{ meta.title }}">
 
