@@ -33,3 +33,9 @@ Voici donc comment non pas «&nbsp;imaginer un destin littéraire au rap frança
 Ce livre entreprend de refaire la généalogie d’une question d’histoire littéraire qui, parce qu’elle réfléchit le fonctionnement politique et impérial d’une nation dont le rapport à l’altérité se résout précisément dans la littérature, exige un consensus critique et historiographique plus juste.
 
 <div class="signature">Vabre, avril 2025</div>
+
+<p class="preface-link">
+  <a href="/1-penser-la-francophonie-par-la-barbarie/">
+    Lire la première partie →
+  </a>
+</p>
