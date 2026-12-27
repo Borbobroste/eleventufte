@@ -1,6 +1,7 @@
 ---
 title: "I. Penser la francophonie par la barbarie"
 subtitle: "Une autre histoire littéraire"
+description: "Première partie de *Francophonie : une généalogie barbare*, de Nicolas Hossard."
 permalink: "/1-penser-la-francophonie-par-la-barbarie/"
 layout: "lecture.njk"
 ---
