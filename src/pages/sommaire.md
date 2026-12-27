@@ -15,11 +15,9 @@ layout: "lecture.njk"
 
 <p class="sommaire-introduction"><em>Un chapitre clos</em></p>
 
-<p>L’éclat d’un reflet</p>
-
-<p>« Francophone » = « barbare » ?</p>
-
-<p>Une généalogie et un devenir communs</p>
+<p class="sommaire-chapitre">L’éclat d’un reflet</p>
+<p class="sommaire-chapitre">« Francophone » = « barbare » ?</p>
+<p class="sommaire-chapitre">Une généalogie et un devenir communs</p>
 
 <div class="sommaire-partie">
   <h2>II. La fabrique de l’aube</h2>
@@ -28,11 +26,9 @@ layout: "lecture.njk"
 
 <p class="sommaire-introduction"><em>Césaire et Kateb par Rimbaud</em></p>
 
-<p>Rimbaud en miroir</p>
-
-<p>Deux trajectoires altérologiques</p>
-
-<p>D’une aube l’autre</p>
+<p class="sommaire-chapitre">Rimbaud en miroir</p>
+<p class="sommaire-chapitre">Deux trajectoires altérologiques</p>
+<p class="sommaire-chapitre">D’une aube l’autre</p>
 
 <div class="sommaire-partie">
   <h2>III. La scène primitive</h2>
@@ -41,8 +37,6 @@ layout: "lecture.njk"
 
 <p class="sommaire-introduction"><em>Une théorie radicale</em></p>
 
-<p>« Quel est ce langage étranger ? »</p>
-
-<p>Le phonocentrisme à l’œuvre</p>
-
-<p>Barbare à la lettre</p>
+<p class="sommaire-chapitre">« Quel est ce langage étranger ? »</p>
+<p class="sommaire-chapitre">Le phonocentrisme à l’œuvre</p>
+<p class="sommaire-chapitre">Barbare à la lettre</p>
