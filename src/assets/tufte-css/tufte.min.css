@@ -235,45 +235,12 @@ sup {
   text-align: center;
 }
 
-.sommaire-partie {
-  text-align: center;
-  margin-top: 3rem;
-  margin-bottom: 1.5rem;
-}
-
-.sommaire-partie h2 {
-  text-align: center;
-  margin-bottom: 0.2rem;
-}
-
-.sommaire-partie p {
-  text-align: center;
-  margin-top: 0;
-  font-style: italic;
-}
-
-.sommaire-introduction {
-  text-align: left;
-  margin-top: 1.5rem;
-  margin-bottom: 0.8rem;
-}
-
-.sommaire-preface {
-  text-align: left;
-}
+/* SOMMAIRE */
 
 .sommaire-partie {
   width: 100%;
-  max-width: 100%;
-  margin: 3rem 0 1.5rem;
+  margin: 3rem 0 1rem;
   text-align: center;
-}
-
-@media (min-width: 760px) {
-  .sommaire-partie {
-    width: 55%;
-    margin-left: 12.5%;
-  }
 }
 
 .sommaire-partie h2 {
@@ -283,10 +250,24 @@ sup {
 
 .sommaire-partie p {
   text-align: center !important;
+  font-style: italic;
   margin-top: 0;
+  margin-bottom: 0;
 }
 
-/* Espacement des chapitres */
+.sommaire-introduction {
+  text-align: left;
+  margin-top: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
 .lecture-page .sommaire-chapitre {
-  margin-bottom: 0.6rem;
+  text-align: left;
+  margin-top: 0;
+  margin-bottom: 0.35rem;
+  line-height: 1.4;
+}
+
+.sommaire-preface {
+  text-align: left;
 }
