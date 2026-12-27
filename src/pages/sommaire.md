@@ -6,52 +6,43 @@ permalink: "/sommaire/"
 layout: "lecture.njk"
 ---
 
-## [Préface](/preface/)
+<h2 class="sommaire-preface"><a href="/preface/">Préface</a></h2>
 
 <div class="sommaire-partie">
-
-## [I. Penser la francophonie par la barbarie](/1-penser-la-francophonie-par-la-barbarie/)
-
-*Une autre histoire littéraire*
-
+  <h2><a href="/1-penser-la-francophonie-par-la-barbarie/">I. Penser la francophonie par la barbarie</a></h2>
+  <p>Une autre histoire littéraire</p>
 </div>
 
-*Un chapitre clos*
+<p class="sommaire-introduction"><em>Un chapitre clos</em></p>
 
-L’éclat d’un reflet
+<p>L’éclat d’un reflet</p>
 
-« Francophone » = « barbare » ?
+<p>« Francophone » = « barbare » ?</p>
 
-Une généalogie et un devenir communs
+<p>Une généalogie et un devenir communs</p>
 
 <div class="sommaire-partie">
-
-## II. La fabrique de l’aube
-
-*Retour sur le moment postcolonial*
-
+  <h2>II. La fabrique de l’aube</h2>
+  <p>Retour sur le moment postcolonial</p>
 </div>
 
-*Césaire et Kateb par Rimbaud*
+<p class="sommaire-introduction"><em>Césaire et Kateb par Rimbaud</em></p>
 
-Rimbaud en miroir
+<p>Rimbaud en miroir</p>
 
-Deux trajectoires altérologiques
+<p>Deux trajectoires altérologiques</p>
 
-D’une aube l’autre
+<p>D’une aube l’autre</p>
 
 <div class="sommaire-partie">
-
-## III. La scène primitive
-
-*Jean-Jacques Rousseau*
-
+  <h2>III. La scène primitive</h2>
+  <p>Jean-Jacques Rousseau</p>
 </div>
 
-*Une théorie radicale*
+<p class="sommaire-introduction"><em>Une théorie radicale</em></p>
 
-« Quel est ce langage étranger ? »
+<p>« Quel est ce langage étranger ? »</p>
 
-Le phonocentrisme à l’œuvre
+<p>Le phonocentrisme à l’œuvre</p>
 
-Barbare à la lettre
+<p>Barbare à la lettre</p>
