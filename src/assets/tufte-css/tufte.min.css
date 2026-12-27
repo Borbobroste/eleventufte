@@ -262,31 +262,23 @@ sup {
   text-align: left;
 }
 
-.sommaire-partie p {
-  text-align: center !important;
-  margin-top: 0;
-  font-style: italic;
-}
-
 .sommaire-partie {
-  max-width: 55%;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.sommaire-partie p {
-  text-align: center !important;
+  width: 100%;
+  text-align: center;
+  margin: 3rem 0 1.5rem;
 }
 
 .sommaire-partie h2 {
+  text-align: center;
   margin-bottom: 0.2rem;
 }
 
 .sommaire-partie p {
+  text-align: center !important;
   margin-top: 0;
 }
 
-.sommaire-introduction,
-.sommaire-introduction + p {
-  margin-bottom: 0.4rem;
+/* Espacement des chapitres */
+.lecture-page .sommaire-chapitre {
+  margin-bottom: 0.6rem;
 }
