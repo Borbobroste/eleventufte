@@ -234,3 +234,17 @@ sup {
   width: 100%;
   text-align: center;
 }
+
+.sommaire-partie {
+  text-align: center;
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.sommaire-partie h2 {
+  text-align: center;
+}
+
+.sommaire-partie p {
+  text-align: center;
+}
