@@ -8,9 +8,15 @@ layout: "lecture.njk"
 
 ## [Préface](/preface/)
 
+<div class="sommaire-partie">
+
 ## [I. Penser la francophonie par la barbarie](/1-penser-la-francophonie-par-la-barbarie/)
 
 *Une autre histoire littéraire*
+
+</div>
+
+*Un chapitre clos*
 
 L’éclat d’un reflet
 
@@ -18,9 +24,15 @@ L’éclat d’un reflet
 
 Une généalogie et un devenir communs
 
-## II. La fabrique de l’aube : Césaire et Kateb par Rimbaud
+<div class="sommaire-partie">
+
+## II. La fabrique de l’aube
 
 *Retour sur le moment postcolonial*
+
+</div>
+
+*Césaire et Kateb par Rimbaud*
 
 Rimbaud en miroir
 
@@ -28,7 +40,13 @@ Deux trajectoires altérologiques
 
 D’une aube l’autre
 
-## III. La scène primitive : Jean-Jacques Rousseau
+<div class="sommaire-partie">
+
+## III. La scène primitive
+
+*Jean-Jacques Rousseau*
+
+</div>
 
 *Une théorie radicale*
 
