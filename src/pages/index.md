@@ -19,6 +19,6 @@ Voilà plus de dix ans que Nicolas Hossard s’emploie à faire connaître l’i
 <p class="preface-link"><a href="/preface">Lire la préface →</a></p>
 
 <p class="index-links">
-  <a href="/table-des-matieres.pdf">Table des matières →</a>
+  <a href="/sommaire/">Sommaire →</a>
   <a href="https://amzn.eu/d/03eizw3q">Commander le livre →</a>
 </p>
