@@ -263,11 +263,17 @@ sup {
 }
 
 .sommaire-partie {
-  width: 55%;
-  margin-left: 12.5%;
-  margin-top: 3rem;
-  margin-bottom: 1.5rem;
+  width: 100%;
+  max-width: 100%;
+  margin: 3rem 0 1.5rem;
   text-align: center;
+}
+
+@media (min-width: 760px) {
+  .sommaire-partie {
+    width: 55%;
+    margin-left: 12.5%;
+  }
 }
 
 .sommaire-partie h2 {
